@@ -18,10 +18,8 @@ on:
       - 'robot/**'
       - '.github/workflows/entretien.yml'
 
-permissions:
-  contents: write # enregistrer ce que le robot a noté (etat/etat.json)
-  pages: write # publier le site
-  id-token: write # demandé par la publication du site
+# Aucun droit par défaut : chaque étape ci-dessous ne reçoit que les siens.
+permissions: {}
 
 # Un seul passage à la fois.
 concurrency:
@@ -33,9 +31,8 @@ jobs:
     runs-on: ubuntu-latest
     # Un registre peut ralentir ses réponses : le contrôle prend alors plusieurs dizaines de minutes.
     timeout-minutes: 90
-    environment:
-      name: github-pages
-      url: ${{ steps.publication.outputs.page_url }}
+    permissions:
+      contents: write # enregistrer ce que le robot a noté (etat/etat.json)
     steps:
       - uses: actions/checkout@v7
 
@@ -63,5 +60,29 @@ jobs:
         with:
           path: _site
 
-      - id: publication
+  # La publication a son propre passage : juste après sa fabrication, l'archive du site
+  # n'est pas toujours visible, et la publier dans la foulée échoue une fois sur quelques-unes
+  # (défaut connu de GitHub, signalé chez actions/deploy-pages sous le numéro 451).
+  publication:
+    needs: entretien
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write # publier le site
+      id-token: write # demandé par la publication du site
+    environment:
+      name: github-pages
+      url: ${{ steps.essai1.outputs.page_url || steps.essai2.outputs.page_url }}
+    steps:
+      - id: essai1
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      # Si l'archive n'était pas encore visible : un second essai, une minute plus tard.
+      - name: Attendre avant le second essai
+        if: steps.essai1.outcome == 'failure'
+        run: sleep 60
+
+      - id: essai2
+        if: steps.essai1.outcome == 'failure'
         uses: actions/deploy-pages@v5

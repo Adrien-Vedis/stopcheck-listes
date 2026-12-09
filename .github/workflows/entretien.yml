@@ -1,0 +1,67 @@
+# Entretien automatique des listes de l'extension.
+# Le robot contrôle les adresses, enregistre ce qu'il a noté, puis publie le site
+# (la liste que les extensions téléchargent, et la politique de confidentialité).
+name: Entretien des listes
+
+on:
+  schedule:
+    # Chaque lundi à 4 h 17 (heure universelle), en dehors des heures pleines de GitHub.
+    - cron: '17 4 * * 1'
+  # Bouton « Run workflow » : lancer un contrôle à la main.
+  workflow_dispatch:
+  # Quand les listes ou le robot changent : republier, sans recontrôler les adresses.
+  push:
+    branches: [main]
+    paths:
+      - 'source/**'
+      - 'pages/**'
+      - 'robot/**'
+      - '.github/workflows/entretien.yml'
+
+permissions:
+  contents: write # enregistrer ce que le robot a noté (etat/etat.json)
+  pages: write # publier le site
+  id-token: write # demandé par la publication du site
+
+# Un seul passage à la fois.
+concurrency:
+  group: entretien
+  cancel-in-progress: false
+
+jobs:
+  entretien:
+    runs-on: ubuntu-latest
+    # Un registre peut ralentir ses réponses : le contrôle prend alors plusieurs dizaines de minutes.
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      # Si le robot s'arrête ici (code de sortie 1), rien n'est enregistré ni publié :
+      # le site reste tel qu'il était, et GitHub prévient par e-mail.
+      - name: Contrôler les adresses et préparer la liste
+        run: node robot/entretien.mjs ${{ github.event_name == 'push' && '--sans-controle' || '' }}
+
+      - name: Enregistrer ce que le robot a noté
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add etat/etat.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Entretien du $(date -u +%F)"
+            git pull --rebase
+            git push
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: publication
+        uses: actions/deploy-pages@v4

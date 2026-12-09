@@ -1,0 +1,4454 @@
+{
+  "version": "2026-12-08",
+  "etat": {
+    "suffixes": [
+      "gouv.fr"
+    ],
+    "domaines": [
+      {
+        "domaine": "ameli.fr",
+        "nom": "Assurance Maladie",
+        "alias": [
+          "ameli",
+          "ameli.fr"
+        ],
+        "aliasAmbigus": [
+          "Assurance Maladie",
+          "l'Assurance Maladie"
+        ],
+        "nomAvecDe": "de l'Assurance Maladie",
+        "siteOfficiel": "https://www.ameli.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://lannuaire.service-public.gouv.fr/gouvernement/ff0017f1-00fd-4ac6-a423-f3cb0a99836e"
+      },
+      {
+        "domaine": "service-public.fr",
+        "nom": "Service Public (ancienne adresse)",
+        "verifieLe": "2026-12-07",
+        "source": "https://www.service-public.gouv.fr/"
+      },
+      {
+        "domaine": "caf.fr",
+        "nom": "Allocations familiales (CAF)",
+        "alias": [
+          "caf.fr"
+        ],
+        "aliasAmbigus": [
+          "CAF",
+          "Allocations familiales",
+          "Caisse d'allocations familiales"
+        ],
+        "nomAvecDe": "de la CAF",
+        "siteOfficiel": "https://www.caf.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://lannuaire.service-public.gouv.fr/gouvernement/b1e14803-6c0f-4e1d-9d38-c0a2dc6096a6"
+      },
+      {
+        "domaine": "francetravail.fr",
+        "nom": "France Travail",
+        "alias": [
+          "France Travail",
+          "francetravail.fr"
+        ],
+        "nomAvecDe": "de France Travail",
+        "siteOfficiel": "https://www.francetravail.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.service-public.gouv.fr/particuliers/actualites/A17001"
+      },
+      {
+        "domaine": "pole-emploi.fr",
+        "nom": "France Travail (ancienne adresse Pôle emploi)",
+        "alias": [
+          "Pôle emploi",
+          "pole-emploi.fr"
+        ],
+        "nomAvecDe": "de France Travail (anciennement Pôle emploi)",
+        "siteOfficiel": "https://www.francetravail.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.francetravail.fr/accueil/"
+      },
+      {
+        "domaine": "urssaf.fr",
+        "nom": "Urssaf",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/occitanie/herault/829be0cf-4b3b-435b-a915-339f1e50c281"
+      },
+      {
+        "domaine": "lassuranceretraite.fr",
+        "nom": "L'Assurance retraite",
+        "alias": [
+          "lassuranceretraite",
+          "lassuranceretraite.fr"
+        ],
+        "aliasAmbigus": [
+          "L'Assurance retraite",
+          "Assurance retraite"
+        ],
+        "nomAvecDe": "de l'Assurance retraite",
+        "siteOfficiel": "https://www.lassuranceretraite.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/N381"
+      },
+      {
+        "domaine": "info-retraite.fr",
+        "nom": "Info Retraite",
+        "verifieLe": "2026-12-07",
+        "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/N381"
+      },
+      {
+        "domaine": "agirc-arrco.fr",
+        "nom": "Agirc-Arrco (retraite complémentaire)",
+        "alias": [
+          "Agirc-Arrco",
+          "agirc-arrco.fr"
+        ],
+        "nomAvecDe": "de l'Agirc-Arrco",
+        "siteOfficiel": "https://www.agirc-arrco.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/N381"
+      },
+      {
+        "domaine": "msa.fr",
+        "nom": "MSA (Mutualité sociale agricole)",
+        "alias": [
+          "msa.fr"
+        ],
+        "aliasAmbigus": [
+          "MSA",
+          "Mutualité sociale agricole"
+        ],
+        "nomAvecDe": "de la MSA",
+        "siteOfficiel": "https://www.msa.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://lannuaire.service-public.gouv.fr/gouvernement/892189e1-7636-4268-ba72-a3a5f473c481"
+      },
+      {
+        "domaine": "net-entreprises.fr",
+        "nom": "Net-entreprises",
+        "verifieLe": "2026-12-07",
+        "source": "https://www.net-entreprises.fr/"
+      },
+      {
+        "domaine": "cnil.fr",
+        "nom": "CNIL",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/autorites-independantes/785c85d5-8400-4545-9a0b-9fa47b23ef6e"
+      },
+      {
+        "domaine": "banque-france.fr",
+        "nom": "Banque de France",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/institutions-juridictions/15c373bd-3034-4296-a990-533d0238a6ab"
+      },
+      {
+        "domaine": "vie-publique.fr",
+        "nom": "Vie publique",
+        "verifieLe": "2026-12-07",
+        "source": "https://dila.gouv.fr/"
+      },
+      {
+        "domaine": "justice.fr",
+        "nom": "Justice.fr",
+        "verifieLe": "2026-12-07",
+        "source": "https://www.justice.fr/"
+      },
+      {
+        "domaine": "sante.fr",
+        "nom": "Santé.fr",
+        "verifieLe": "2026-12-07",
+        "source": "https://www.sante.fr/"
+      },
+      {
+        "domaine": "monespacesante.fr",
+        "nom": "Mon espace santé",
+        "alias": [
+          "monespacesante",
+          "monespacesante.fr"
+        ],
+        "aliasAmbigus": [
+          "Mon espace santé"
+        ],
+        "nomAvecDe": "de Mon espace santé",
+        "siteOfficiel": "https://www.monespacesante.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.monespacesante.fr/"
+      },
+      {
+        "domaine": "has-sante.fr",
+        "nom": "Haute Autorité de santé",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/autorites-independantes/df118fe7-bb5e-49f9-8ff0-3fdcaa4011f1"
+      },
+      {
+        "domaine": "santepubliquefrance.fr",
+        "nom": "Santé publique France",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/gouvernement/a8d71892-601f-4cfd-b954-19b40f615434"
+      },
+      {
+        "domaine": "assemblee-nationale.fr",
+        "nom": "Assemblée nationale",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/institutions-juridictions/bffc950d-cc09-4a75-abab-97f7350a05d7"
+      },
+      {
+        "domaine": "senat.fr",
+        "nom": "Sénat",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/institutions-juridictions/59003280-8fff-4bc0-b5df-a27299c4d588"
+      },
+      {
+        "domaine": "elysee.fr",
+        "nom": "Présidence de la République",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/institutions-juridictions/1ad32e5b-c83c-472d-b3cc-6d7453f88b36"
+      },
+      {
+        "domaine": "conseil-constitutionnel.fr",
+        "nom": "Conseil constitutionnel",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/institutions-juridictions/33090c40-44e9-45f2-aace-1682c73e2048"
+      },
+      {
+        "domaine": "conseil-etat.fr",
+        "nom": "Conseil d'État",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/institutions-juridictions/003022d4-6d9c-450d-a4a3-4a3c43c4a340"
+      },
+      {
+        "domaine": "courdecassation.fr",
+        "nom": "Cour de cassation",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/institutions-juridictions/c67a8733-b51c-49c4-9b5f-d319ddcb5df6"
+      },
+      {
+        "domaine": "defenseurdesdroits.fr",
+        "nom": "Défenseur des droits",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/autorites-independantes/1867f065-c823-4362-8d0f-8ca6b011a10f"
+      },
+      {
+        "domaine": "inpi.fr",
+        "nom": "INPI",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/gouvernement/53b65f85-3508-4f9c-855d-fa853e98acc0"
+      },
+      {
+        "domaine": "parcoursup.fr",
+        "nom": "Parcoursup (ancienne adresse)",
+        "verifieLe": "2026-12-07",
+        "source": "https://www.parcoursup.gouv.fr/"
+      },
+      {
+        "domaine": "demarches-simplifiees.fr",
+        "nom": "Démarches simplifiées (ancienne adresse)",
+        "verifieLe": "2026-12-07",
+        "source": "https://demarche.numerique.gouv.fr/"
+      },
+      {
+        "domaine": "insee.fr",
+        "nom": "Insee",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/gouvernement/278bf3d4-9cf3-4a36-a317-ec56fb0abc52"
+      },
+      {
+        "domaine": "meteofrance.com",
+        "nom": "Météo-France",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/gouvernement/8a787d4b-2fad-4870-9baf-f9387defaf28"
+      },
+      {
+        "domaine": "ccomptes.fr",
+        "nom": "Cour des comptes",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/institutions-juridictions/6d3b7be4-3b13-45da-9836-4766e37bc569"
+      },
+      {
+        "domaine": "arcom.fr",
+        "nom": "Arcom",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/autorites-independantes/d3bb7765-389c-488f-8f39-9a30f005c15b"
+      },
+      {
+        "domaine": "arcep.fr",
+        "nom": "Arcep",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/autorites-independantes/dcb1b07e-82e0-4ac9-809e-eff760af96e3"
+      },
+      {
+        "domaine": "amf-france.org",
+        "nom": "Autorité des marchés financiers",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/autorites-independantes/b34412d8-8ae3-42df-8805-a20c32bc8584"
+      },
+      {
+        "domaine": "onisep.fr",
+        "nom": "Onisep",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/gouvernement/f2e69efd-7783-47f6-aaea-8c80b0ea7fee"
+      },
+      {
+        "domaine": "cned.fr",
+        "nom": "Cned",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/gouvernement/4ea8ade8-3d50-46e7-b79e-0b1fbbb12ea3"
+      },
+      {
+        "domaine": "bnf.fr",
+        "nom": "Bibliothèque nationale de France",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/gouvernement/75fb0b28-d078-468f-9eea-1c8bf6ae4d92"
+      },
+      {
+        "domaine": "hatvp.fr",
+        "nom": "HATVP",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/autorites-independantes/6b3a3ea8-2808-4246-9be8-61ce80e569fd"
+      },
+      {
+        "domaine": "cada.fr",
+        "nom": "CADA",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/autorites-independantes/08dc354d-87d2-4b70-9fe3-044969aab4fa"
+      },
+      {
+        "domaine": "caissedesdepots.fr",
+        "nom": "Caisse des dépôts",
+        "verifieLe": "2026-12-07",
+        "source": "https://lannuaire.service-public.gouv.fr/institutions-juridictions/20b442d5-1447-44db-a2f9-e7f7462e804d"
+      },
+      {
+        "domaine": "assurance-maladie.fr",
+        "nom": "Assurance Maladie (site institutionnel)",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.ameli.fr/"
+      },
+      {
+        "domaine": "francetravail.org",
+        "nom": "France Travail (site institutionnel)",
+        "verifieLe": "2026-12-08",
+        "source": "https://fr.wikipedia.org/wiki/France_Travail"
+      },
+      {
+        "domaine": "impots.gouv.fr",
+        "nom": "impots.gouv.fr",
+        "alias": [
+          "impots.gouv.fr",
+          "impots.gouv"
+        ],
+        "aliasAmbigus": [
+          "Impôts"
+        ],
+        "nomAvecDe": "des impôts",
+        "siteOfficiel": "https://www.impots.gouv.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.impots.gouv.fr/"
+      },
+      {
+        "domaine": "antai.gouv.fr",
+        "nom": "ANTAI",
+        "alias": [
+          "ANTAI",
+          "antai.gouv.fr"
+        ],
+        "nomAvecDe": "de l'ANTAI (l'agence qui traite les amendes)",
+        "siteOfficiel": "https://www.antai.gouv.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.antai.gouv.fr/"
+      },
+      {
+        "domaine": "amendes.gouv.fr",
+        "nom": "Amendes.gouv.fr",
+        "alias": [
+          "amendes.gouv.fr",
+          "amendes.gouv"
+        ],
+        "nomAvecDe": "du paiement des amendes",
+        "siteOfficiel": "https://www.amendes.gouv.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.antai.gouv.fr/"
+      },
+      {
+        "domaine": "franceconnect.gouv.fr",
+        "nom": "FranceConnect",
+        "alias": [
+          "FranceConnect",
+          "franceconnect.gouv.fr"
+        ],
+        "nomAvecDe": "de FranceConnect",
+        "siteOfficiel": "https://www.franceconnect.gouv.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.franceconnect.gouv.fr/"
+      },
+      {
+        "domaine": "moncompteformation.gouv.fr",
+        "nom": "Mon compte formation",
+        "alias": [
+          "moncompteformation",
+          "moncompteformation.gouv.fr"
+        ],
+        "aliasAmbigus": [
+          "Mon compte formation",
+          "CPF"
+        ],
+        "nomAvecDe": "de Mon compte formation",
+        "siteOfficiel": "https://www.moncompteformation.gouv.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.moncompteformation.gouv.fr/"
+      },
+      {
+        "domaine": "service-public.gouv.fr",
+        "nom": "Service Public",
+        "alias": [
+          "service-public.fr",
+          "service-public.gouv.fr"
+        ],
+        "aliasAmbigus": [
+          "Service Public"
+        ],
+        "nomAvecDe": "de Service-Public.fr",
+        "siteOfficiel": "https://www.service-public.gouv.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.service-public.gouv.fr/"
+      },
+      {
+        "domaine": "ants.gouv.fr",
+        "nom": "France Titres (ANTS)",
+        "alias": [
+          "ants.gouv.fr",
+          "France Titres"
+        ],
+        "aliasAmbigus": [
+          "ANTS"
+        ],
+        "nomAvecDe": "de France Titres (ANTS)",
+        "siteOfficiel": "https://ants.gouv.fr/",
+        "verifieLe": "2026-12-08",
+        "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/N367"
+      },
+      {
+        "domaine": "dhs.gov",
+        "nom": "Gouvernement des États-Unis",
+        "verifieLe": "2026-12-07",
+        "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/etats-unis/conseils-aux-voyageurs-entree-sejour"
+      },
+      {
+        "domaine": "cbp.gov",
+        "nom": "Douanes des États-Unis (CBP)",
+        "verifieLe": "2026-12-07",
+        "source": "https://esta.cbp.dhs.gov/"
+      },
+      {
+        "domaine": "gov.uk",
+        "nom": "Gouvernement britannique",
+        "verifieLe": "2026-12-07",
+        "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/royaume-uni/conseils-aux-voyageurs-entree-sejour"
+      },
+      {
+        "domaine": "canada.ca",
+        "nom": "Gouvernement du Canada",
+        "verifieLe": "2026-12-07",
+        "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/canada/conseils-aux-voyageurs-entree-sejour"
+      }
+    ]
+  },
+  "demarches": [
+    {
+      "id": "carte-grise",
+      "nom": "carte grise",
+      "expressions": [
+        "demande de carte grise",
+        "carte grise en ligne",
+        "commander votre carte grise",
+        "commander ma carte grise",
+        "faire sa carte grise",
+        "faire ma carte grise",
+        "refaire sa carte grise",
+        "refaire ma carte grise",
+        "duplicata de carte grise",
+        "changement d'adresse carte grise",
+        "changement de titulaire carte grise",
+        "changement de titulaire de la carte grise",
+        "changement de proprietaire carte grise",
+        "demande de certificat d'immatriculation",
+        "certificat d'immatriculation en ligne"
+      ],
+      "motsDomaine": [
+        "cartegrise",
+        "cartesgrises",
+        "immatriculation"
+      ],
+      "siteOfficiel": {
+        "nom": "France Titres (ANTS)",
+        "url": "https://immatriculation.ants.gouv.fr/"
+      },
+      "verifieLe": "2026-12-07",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/N367"
+    },
+    {
+      "id": "permis-de-conduire",
+      "nom": "permis de conduire",
+      "expressions": [
+        "demande de permis de conduire",
+        "duplicata de permis de conduire",
+        "renouvellement de permis de conduire",
+        "renouvellement du permis de conduire",
+        "refaire son permis de conduire",
+        "refaire mon permis de conduire",
+        "demande de permis de conduire international",
+        "demande de permis international"
+      ],
+      "exclusions": [
+        "auto ecole",
+        "heures de conduite",
+        "lecons de conduite",
+        "code de la route en ligne",
+        "permis de construire",
+        "permis bateau",
+        "permis de chasse"
+      ],
+      "motsDomaine": [
+        "permisdeconduire",
+        "permisconduire",
+        "permisinternational"
+      ],
+      "siteOfficiel": {
+        "nom": "France Titres (ANTS)",
+        "url": "https://permisdeconduire.ants.gouv.fr/"
+      },
+      "verifieLe": "2026-12-07",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/N530"
+    },
+    {
+      "id": "carte-identite-passeport",
+      "nom": "carte d'identité ou passeport",
+      "expressions": [
+        "demande de passeport",
+        "renouvellement de passeport",
+        "pre-demande de passeport",
+        "refaire son passeport",
+        "demande de carte d'identite",
+        "demande de carte nationale d'identite",
+        "renouvellement de carte d'identite",
+        "pre-demande de carte d'identite",
+        "refaire sa carte d'identite"
+      ],
+      "exclusions": [
+        "photo d'identite",
+        "photos d'identite",
+        "photomaton"
+      ],
+      "motsDomaine": [
+        "passeport",
+        "carteidentite",
+        "cartedidentite"
+      ],
+      "siteOfficiel": {
+        "nom": "France Titres (ANTS)",
+        "url": "https://passeport.ants.gouv.fr/"
+      },
+      "verifieLe": "2026-12-07",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/N358"
+    },
+    {
+      "id": "acte-etat-civil",
+      "nom": "acte de naissance, de mariage ou de décès",
+      "expressions": [
+        "demande d'acte de naissance",
+        "acte de naissance en ligne",
+        "commander un acte de naissance",
+        "demande d'extrait d'acte de naissance",
+        "demande de copie integrale d'acte de naissance",
+        "demande d'acte de mariage",
+        "acte de mariage en ligne",
+        "demande d'acte de deces",
+        "acte de deces en ligne",
+        "demande d'acte d'etat civil"
+      ],
+      "exclusions": [
+        "genealogie",
+        "arbre genealogique",
+        "archives departementales"
+      ],
+      "motsDomaine": [
+        "actedenaissance",
+        "actenaissance",
+        "actesnaissance",
+        "etatcivil",
+        "actedemariage",
+        "actededeces"
+      ],
+      "siteOfficiel": {
+        "nom": "Service Public",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R1406"
+      },
+      "gratuit": true,
+      "verifieLe": "2026-12-07",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1427"
+    },
+    {
+      "id": "casier-judiciaire",
+      "nom": "extrait de casier judiciaire",
+      "expressions": [
+        "demande d'extrait de casier judiciaire",
+        "demande de casier judiciaire",
+        "extrait de casier judiciaire en ligne",
+        "casier judiciaire en ligne",
+        "obtenir votre extrait de casier judiciaire",
+        "demande de bulletin n 3"
+      ],
+      "motsDomaine": [
+        "casierjudiciaire",
+        "extraitcasier"
+      ],
+      "siteOfficiel": {
+        "nom": "Casier judiciaire national",
+        "url": "https://casier-judiciaire.justice.gouv.fr/"
+      },
+      "gratuit": true,
+      "verifieLe": "2026-12-07",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1420"
+    },
+    {
+      "id": "crit-air",
+      "nom": "vignette Crit'Air",
+      "expressions": [
+        "commander votre vignette crit'air",
+        "commander sa vignette crit'air",
+        "commander ma vignette crit'air",
+        "commande de vignette crit'air",
+        "demande de vignette crit'air",
+        "acheter votre vignette crit'air",
+        "acheter sa vignette crit'air",
+        "obtenir votre vignette crit'air",
+        "vignette crit'air en ligne",
+        "demande de certificat qualite de l'air",
+        "commander votre certificat qualite de l'air"
+      ],
+      "motsDomaine": [
+        "critair",
+        "vignettecritair",
+        "certificatair"
+      ],
+      "siteOfficiel": {
+        "nom": "Site officiel Crit'Air",
+        "url": "https://www.certificat-air.gouv.fr/"
+      },
+      "verifieLe": "2026-12-07",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371"
+    },
+    {
+      "id": "amende",
+      "nom": "paiement d'une amende",
+      "expressions": [
+        "payer votre amende",
+        "payer mon amende",
+        "payer une amende",
+        "payer son amende",
+        "paiement de votre amende",
+        "paiement de l'amende",
+        "paiement des amendes",
+        "regler votre amende",
+        "reglement de votre amende",
+        "payer votre avis de contravention",
+        "paiement de votre avis de contravention"
+      ],
+      "exclusions": [
+        "avocat",
+        "avocats",
+        "contester votre amende",
+        "contestation d'amende"
+      ],
+      "motsDomaine": [
+        "amende",
+        "amendes",
+        "antai",
+        "contravention"
+      ],
+      "siteOfficiel": {
+        "nom": "Amendes.gouv.fr",
+        "url": "https://www.amendes.gouv.fr/"
+      },
+      "verifieLe": "2026-12-07",
+      "source": "https://www.antai.gouv.fr/"
+    },
+    {
+      "id": "timbre-fiscal",
+      "nom": "timbre fiscal",
+      "expressions": [
+        "acheter un timbre fiscal",
+        "acheter votre timbre fiscal",
+        "achat de timbre fiscal",
+        "achat d'un timbre fiscal",
+        "timbre fiscal en ligne",
+        "timbre fiscal electronique",
+        "timbre fiscal dematerialise",
+        "commander un timbre fiscal"
+      ],
+      "motsDomaine": [
+        "timbrefiscal",
+        "timbresfiscaux"
+      ],
+      "siteOfficiel": {
+        "nom": "Timbres fiscaux (impots.gouv.fr)",
+        "url": "https://timbres.impots.gouv.fr/"
+      },
+      "verifieLe": "2026-12-07",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21258"
+    },
+    {
+      "id": "non-gage",
+      "nom": "certificat de non-gage",
+      "expressions": [
+        "demande de certificat de non gage",
+        "certificat de non gage en ligne",
+        "obtenir votre certificat de non gage",
+        "obtenir un certificat de non gage",
+        "telecharger votre certificat de non gage",
+        "demande de certificat de situation administrative",
+        "obtenir votre certificat de situation administrative"
+      ],
+      "motsDomaine": [
+        "nongage",
+        "certificatnongage"
+      ],
+      "siteOfficiel": {
+        "nom": "HistoVec",
+        "url": "https://histovec.interieur.gouv.fr/"
+      },
+      "gratuit": true,
+      "verifieLe": "2026-12-07",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1360"
+    },
+    {
+      "id": "points-permis",
+      "nom": "solde de points du permis",
+      "expressions": [
+        "consulter vos points de permis",
+        "consulter mes points de permis",
+        "consulter son solde de points",
+        "consulter votre solde de points",
+        "connaitre votre solde de points",
+        "connaitre son solde de points",
+        "solde de points du permis",
+        "consultation du solde de points"
+      ],
+      "exclusions": [
+        "stage de recuperation de points",
+        "stages de recuperation de points",
+        "stage de sensibilisation"
+      ],
+      "motsDomaine": [
+        "pointspermis",
+        "soldepoints",
+        "mespoints"
+      ],
+      "siteOfficiel": {
+        "nom": "Mes points permis",
+        "url": "https://mespoints.permisdeconduire.gouv.fr/"
+      },
+      "gratuit": true,
+      "verifieLe": "2026-12-07",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/R17121"
+    },
+    {
+      "id": "carte-vitale",
+      "nom": "carte Vitale",
+      "expressions": [
+        "commander votre carte vitale",
+        "commander ma carte vitale",
+        "commander une carte vitale",
+        "demande de carte vitale",
+        "renouvellement de carte vitale",
+        "renouveler votre carte vitale",
+        "renouvellement de votre carte vitale",
+        "mise a jour de votre carte vitale",
+        "mettre a jour votre carte vitale"
+      ],
+      "motsDomaine": [
+        "cartevitale"
+      ],
+      "siteOfficiel": {
+        "nom": "Assurance Maladie (ameli.fr)",
+        "url": "https://www.ameli.fr/"
+      },
+      "gratuit": true,
+      "verifieLe": "2026-12-07",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F265"
+    },
+    {
+      "id": "listes-electorales",
+      "nom": "inscription sur les listes électorales",
+      "expressions": [
+        "inscription sur les listes electorales en ligne",
+        "demande d'inscription sur les listes electorales",
+        "s'inscrire sur les listes electorales",
+        "inscription en ligne sur les listes electorales"
+      ],
+      "motsDomaine": [
+        "listeselectorales",
+        "listeelectorale"
+      ],
+      "siteOfficiel": {
+        "nom": "Service Public",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R16396"
+      },
+      "gratuit": true,
+      "verifieLe": "2026-12-07",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367"
+    },
+    {
+      "id": "esta",
+      "nom": "autorisation de voyage ESTA pour les États-Unis",
+      "autorite": "du gouvernement des États-Unis",
+      "expressions": [
+        "demande d'esta",
+        "demande esta",
+        "formulaire esta",
+        "autorisation esta",
+        "autorisation de voyage esta",
+        "esta en ligne",
+        "obtenir votre esta",
+        "obtenir son esta",
+        "esta usa",
+        "esta etats-unis"
+      ],
+      "motsDomaine": [
+        "esta"
+      ],
+      "siteOfficiel": {
+        "nom": "Site officiel ESTA",
+        "url": "https://esta.cbp.dhs.gov/"
+      },
+      "verifieLe": "2026-12-07",
+      "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/etats-unis/conseils-aux-voyageurs-entree-sejour"
+    },
+    {
+      "id": "eta-royaume-uni",
+      "nom": "autorisation de voyage ETA pour le Royaume-Uni",
+      "autorite": "du gouvernement britannique",
+      "expressions": [
+        "demande d'eta",
+        "demande eta",
+        "eta royaume-uni",
+        "eta uk",
+        "eta angleterre",
+        "autorisation eta",
+        "autorisation de voyage electronique pour le royaume-uni",
+        "obtenir votre eta",
+        "electronic travel authorisation"
+      ],
+      "motsDomaine": [
+        "eta",
+        "etauk"
+      ],
+      "siteOfficiel": {
+        "nom": "GOV.UK",
+        "url": "https://www.gov.uk/eta"
+      },
+      "verifieLe": "2026-12-07",
+      "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/royaume-uni/conseils-aux-voyageurs-entree-sejour"
+    },
+    {
+      "id": "ave-canada",
+      "nom": "autorisation de voyage AVE pour le Canada",
+      "autorite": "du gouvernement du Canada",
+      "expressions": [
+        "demande d'ave",
+        "demande ave",
+        "ave canada",
+        "autorisation ave",
+        "autorisation de voyage electronique pour le canada",
+        "autorisation de voyage electronique canada",
+        "obtenir votre ave",
+        "eta canada"
+      ],
+      "motsDomaine": [
+        "ave",
+        "avecanada",
+        "etacanada"
+      ],
+      "siteOfficiel": {
+        "nom": "Canada.ca",
+        "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/visiter-canada/ave.html"
+      },
+      "verifieLe": "2026-12-07",
+      "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/canada/conseils-aux-voyageurs-entree-sejour"
+    }
+  ],
+  "marques": [
+    {
+      "id": "auchan",
+      "nom": "Auchan",
+      "domaines": [
+        "auchan.fr",
+        "auchan-retail.com",
+        "voyages-auchan.com",
+        "auchan-recrute.fr"
+      ],
+      "siteOfficiel": "https://www.auchan.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://en.wikipedia.org/wiki/Auchan",
+      "categorie": "alimentation"
+    },
+    {
+      "id": "biocoop",
+      "nom": "Biocoop",
+      "domaines": [
+        "biocoop.fr"
+      ],
+      "siteOfficiel": "https://www.biocoop.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Biocoop",
+      "categorie": "alimentation"
+    },
+    {
+      "id": "carrefour",
+      "nom": "Carrefour",
+      "ambigue": true,
+      "domaines": [
+        "carrefour.fr",
+        "carrefour.com"
+      ],
+      "siteOfficiel": "https://www.carrefour.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://en.wikipedia.org/wiki/Carrefour",
+      "categorie": "alimentation"
+    },
+    {
+      "id": "e-leclerc",
+      "nom": "E.Leclerc",
+      "aliasAmbigus": [
+        "Leclerc"
+      ],
+      "domaines": [
+        "e.leclerc"
+      ],
+      "extensions": [
+        "leclerc"
+      ],
+      "siteOfficiel": "https://www.e.leclerc/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.iana.org/domains/root/db/leclerc.html",
+      "categorie": "alimentation"
+    },
+    {
+      "id": "franprix",
+      "nom": "Franprix",
+      "domaines": [
+        "franprix.fr"
+      ],
+      "siteOfficiel": "https://www.franprix.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.plesio.fr/",
+      "categorie": "alimentation"
+    },
+    {
+      "id": "grand-frais",
+      "nom": "Grand Frais",
+      "domaines": [
+        "grandfrais.com"
+      ],
+      "siteOfficiel": "https://www.grandfrais.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Grand_Frais",
+      "categorie": "alimentation"
+    },
+    {
+      "id": "intermarche",
+      "nom": "Intermarché",
+      "domaines": [
+        "intermarche.com"
+      ],
+      "siteOfficiel": "https://www.intermarche.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://en.wikipedia.org/wiki/Intermarch%C3%A9",
+      "categorie": "alimentation"
+    },
+    {
+      "id": "magasins-u",
+      "nom": "Magasins U",
+      "aliasAmbigus": [
+        "Super U",
+        "Hyper U",
+        "U Express",
+        "Système U",
+        "Coopérative U",
+        "Courses U"
+      ],
+      "domaines": [
+        "magasins-u.com",
+        "coursesu.com"
+      ],
+      "siteOfficiel": "https://www.magasins-u.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://en.wikipedia.org/wiki/Coop%C3%A9rative_U",
+      "categorie": "alimentation"
+    },
+    {
+      "id": "monoprix",
+      "nom": "Monoprix",
+      "domaines": [
+        "monoprix.fr"
+      ],
+      "siteOfficiel": "https://www.monoprix.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.plesio.fr/",
+      "categorie": "alimentation"
+    },
+    {
+      "id": "picard-surgeles",
+      "nom": "Picard Surgelés",
+      "aliasAmbigus": [
+        "Picard"
+      ],
+      "domaines": [
+        "picard.fr"
+      ],
+      "siteOfficiel": "https://www.picard.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://en.wikipedia.org/wiki/Picard_Surgel%C3%A9s",
+      "categorie": "alimentation"
+    },
+    {
+      "id": "axa",
+      "nom": "AXA",
+      "ambigue": true,
+      "domaines": [
+        "axa.fr",
+        "axa.com"
+      ],
+      "siteOfficiel": "https://www.axa.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Axa",
+      "categorie": "assurances"
+    },
+    {
+      "id": "allianz",
+      "nom": "Allianz",
+      "ambigue": true,
+      "domaines": [
+        "allianz.fr",
+        "allianz.com"
+      ],
+      "siteOfficiel": "https://www.allianz.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Allianz",
+      "categorie": "assurances"
+    },
+    {
+      "id": "generali",
+      "nom": "Generali",
+      "ambigue": true,
+      "domaines": [
+        "generali.fr",
+        "generali.com"
+      ],
+      "siteOfficiel": "https://www.generali.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Generali",
+      "categorie": "assurances"
+    },
+    {
+      "id": "groupama",
+      "nom": "Groupama",
+      "ambigue": true,
+      "domaines": [
+        "groupama.fr",
+        "groupama.com"
+      ],
+      "siteOfficiel": "https://www.groupama.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Groupama",
+      "categorie": "assurances"
+    },
+    {
+      "id": "gan",
+      "nom": "Gan",
+      "alias": [
+        "Gan Assurances"
+      ],
+      "ambigue": true,
+      "domaines": [
+        "gan.fr",
+        "ganassurances.fr"
+      ],
+      "siteOfficiel": "https://www.gan.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Gan_(entreprise)",
+      "categorie": "assurances"
+    },
+    {
+      "id": "maif",
+      "nom": "MAIF",
+      "domaines": [
+        "maif.fr",
+        "maifsocialclub.fr",
+        "clubauto-maif.com"
+      ],
+      "siteOfficiel": "https://www.maif.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/MAIF",
+      "categorie": "assurances"
+    },
+    {
+      "id": "macif",
+      "nom": "Macif",
+      "domaines": [
+        "macif.fr",
+        "macifavantages.fr",
+        "fondation-macif.org"
+      ],
+      "siteOfficiel": "https://www.macif.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Macif",
+      "categorie": "assurances"
+    },
+    {
+      "id": "maaf",
+      "nom": "MAAF",
+      "domaines": [
+        "maaf.fr"
+      ],
+      "siteOfficiel": "https://www.maaf.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/MAAF",
+      "categorie": "assurances"
+    },
+    {
+      "id": "mma",
+      "nom": "MMA",
+      "ambigue": true,
+      "domaines": [
+        "mma.fr"
+      ],
+      "siteOfficiel": "https://www.mma.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/MMA_(assurance)",
+      "categorie": "assurances"
+    },
+    {
+      "id": "gmf",
+      "nom": "GMF",
+      "ambigue": true,
+      "domaines": [
+        "gmf.fr"
+      ],
+      "siteOfficiel": "https://www.gmf.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Garantie_mutuelle_des_fonctionnaires",
+      "categorie": "assurances"
+    },
+    {
+      "id": "matmut",
+      "nom": "Matmut",
+      "domaines": [
+        "matmut.fr"
+      ],
+      "siteOfficiel": "https://www.matmut.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Matmut",
+      "categorie": "assurances"
+    },
+    {
+      "id": "direct-assurance",
+      "nom": "Direct Assurance",
+      "domaines": [
+        "direct-assurance.fr"
+      ],
+      "siteOfficiel": "https://www.direct-assurance.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://www.wikidata.org/wiki/Q3029354",
+      "categorie": "assurances"
+    },
+    {
+      "id": "abeille-assurances",
+      "nom": "Abeille Assurances",
+      "ambigue": true,
+      "domaines": [
+        "abeille-assurances.fr"
+      ],
+      "siteOfficiel": "https://www.abeille-assurances.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://www.wikidata.org/wiki/Q117012137",
+      "categorie": "assurances"
+    },
+    {
+      "id": "swiss-life",
+      "nom": "Swiss Life",
+      "ambigue": true,
+      "domaines": [
+        "swisslife.fr",
+        "swisslife.com",
+        "swisslife-direct.fr"
+      ],
+      "siteOfficiel": "https://www.swisslife.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Swiss_Life",
+      "categorie": "assurances"
+    },
+    {
+      "id": "april",
+      "nom": "April",
+      "ambigue": true,
+      "domaines": [
+        "april.fr",
+        "april.com",
+        "april-moto.com",
+        "april-international.com",
+        "aprilmarine.fr",
+        "april-on.fr"
+      ],
+      "siteOfficiel": "https://www.april.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/April_(entreprise)",
+      "categorie": "assurances"
+    },
+    {
+      "id": "harmonie-mutuelle",
+      "nom": "Harmonie Mutuelle",
+      "domaines": [
+        "harmonie-mutuelle.fr",
+        "harmonie-et-moi.fr",
+        "harmonie-sante.fr"
+      ],
+      "siteOfficiel": "https://www.harmonie-mutuelle.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Harmonie_mutuelle",
+      "categorie": "assurances"
+    },
+    {
+      "id": "mgen",
+      "nom": "MGEN",
+      "domaines": [
+        "mgen.fr"
+      ],
+      "siteOfficiel": "https://www.mgen.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Mutuelle_g%C3%A9n%C3%A9rale_de_l%27%C3%89ducation_nationale",
+      "categorie": "assurances"
+    },
+    {
+      "id": "malakoff-humanis",
+      "nom": "Malakoff Humanis",
+      "domaines": [
+        "malakoffhumanis.com"
+      ],
+      "siteOfficiel": "https://www.malakoffhumanis.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Malakoff_Humanis",
+      "categorie": "assurances"
+    },
+    {
+      "id": "ag2r-la-mondiale",
+      "nom": "AG2R La Mondiale",
+      "alias": [
+        "AG2R"
+      ],
+      "domaines": [
+        "ag2rlamondiale.fr",
+        "ag2rlamondiale.com"
+      ],
+      "siteOfficiel": "https://www.ag2rlamondiale.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/AG2R_La_Mondiale",
+      "categorie": "assurances"
+    },
+    {
+      "id": "la-mutuelle-generale",
+      "nom": "La Mutuelle Générale",
+      "domaines": [
+        "lamutuellegenerale.fr"
+      ],
+      "siteOfficiel": "https://www.lamutuellegenerale.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/La_Mutuelle_g%C3%A9n%C3%A9rale",
+      "categorie": "assurances"
+    },
+    {
+      "id": "aesio-mutuelle",
+      "nom": "Aésio Mutuelle",
+      "alias": [
+        "Aésio"
+      ],
+      "domaines": [
+        "aesio.fr"
+      ],
+      "siteOfficiel": "https://www.aesio.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/A%C3%A9sio_Mutuelle",
+      "categorie": "assurances"
+    },
+    {
+      "id": "cnp-assurances",
+      "nom": "CNP Assurances",
+      "aliasAmbigus": [
+        "CNP"
+      ],
+      "domaines": [
+        "cnp.fr"
+      ],
+      "siteOfficiel": "https://www.cnp.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/CNP_Assurances",
+      "categorie": "assurances"
+    },
+    {
+      "id": "credit-agricole",
+      "nom": "Crédit Agricole",
+      "domaines": [
+        "credit-agricole.fr",
+        "credit-agricole.com",
+        "credit-agricole.pl"
+      ],
+      "siteOfficiel": "https://www.credit-agricole.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Cr%C3%A9dit_agricole",
+      "categorie": "banques"
+    },
+    {
+      "id": "bnp-paribas",
+      "nom": "BNP Paribas",
+      "aliasAmbigus": [
+        "BNP"
+      ],
+      "domaines": [
+        "group.bnpparibas",
+        "mabanque.bnpparibas",
+        "bnpparibas.com",
+        "bnpparibas.fr"
+      ],
+      "extensions": [
+        "bnpparibas"
+      ],
+      "siteOfficiel": "https://mabanque.bnpparibas/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/BNP_Paribas",
+      "categorie": "banques"
+    },
+    {
+      "id": "societe-generale",
+      "nom": "Société Générale",
+      "domaines": [
+        "societegenerale.com",
+        "societegenerale.fr",
+        "sg.fr"
+      ],
+      "siteOfficiel": "https://particuliers.sg.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_g%C3%A9n%C3%A9rale",
+      "categorie": "banques"
+    },
+    {
+      "id": "lcl",
+      "nom": "LCL",
+      "ambigue": true,
+      "domaines": [
+        "lcl.fr",
+        "lcl.com"
+      ],
+      "siteOfficiel": "https://www.lcl.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Cr%C3%A9dit_lyonnais",
+      "categorie": "banques"
+    },
+    {
+      "id": "caisse-d-epargne",
+      "nom": "Caisse d'Epargne",
+      "alias": [
+        "Caisse Epargne"
+      ],
+      "domaines": [
+        "caisse-epargne.fr"
+      ],
+      "siteOfficiel": "https://www.caisse-epargne.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Caisse_d%27%C3%A9pargne_(banque)",
+      "categorie": "banques"
+    },
+    {
+      "id": "banque-populaire",
+      "nom": "Banque Populaire",
+      "domaines": [
+        "banquepopulaire.fr"
+      ],
+      "siteOfficiel": "https://www.banquepopulaire.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Banque_populaire",
+      "categorie": "banques"
+    },
+    {
+      "id": "bred",
+      "nom": "BRED",
+      "ambigue": true,
+      "domaines": [
+        "bred.fr"
+      ],
+      "siteOfficiel": "https://www.bred.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/BRED_Banque_populaire",
+      "categorie": "banques"
+    },
+    {
+      "id": "credit-mutuel",
+      "nom": "Crédit Mutuel",
+      "domaines": [
+        "creditmutuel.fr",
+        "creditmutuel.com",
+        "cmb.fr",
+        "cmso.com"
+      ],
+      "siteOfficiel": "https://www.creditmutuel.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Cr%C3%A9dit_mutuel",
+      "categorie": "banques"
+    },
+    {
+      "id": "cic",
+      "nom": "CIC",
+      "ambigue": true,
+      "domaines": [
+        "cic.fr"
+      ],
+      "siteOfficiel": "https://www.cic.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Cr%C3%A9dit_industriel_et_commercial",
+      "categorie": "banques"
+    },
+    {
+      "id": "la-banque-postale",
+      "nom": "La Banque Postale",
+      "alias": [
+        "Banque Postale"
+      ],
+      "domaines": [
+        "labanquepostale.fr",
+        "labanquepostale.com"
+      ],
+      "siteOfficiel": "https://www.labanquepostale.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/La_Banque_postale",
+      "categorie": "banques"
+    },
+    {
+      "id": "boursobank",
+      "nom": "BoursoBank",
+      "alias": [
+        "Boursorama",
+        "Boursorama Banque"
+      ],
+      "domaines": [
+        "boursobank.com",
+        "boursorama.com"
+      ],
+      "siteOfficiel": "https://www.boursobank.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Boursorama",
+      "categorie": "banques"
+    },
+    {
+      "id": "fortuneo",
+      "nom": "Fortuneo",
+      "domaines": [
+        "fortuneo.fr"
+      ],
+      "siteOfficiel": "https://www.fortuneo.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Fortuneo",
+      "categorie": "banques"
+    },
+    {
+      "id": "hello-bank",
+      "nom": "Hello bank!",
+      "alias": [
+        "Hellobank"
+      ],
+      "domaines": [
+        "hellobank.fr",
+        "hellobankpro.fr",
+        "hellobank.be"
+      ],
+      "siteOfficiel": "https://www.hellobank.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://www.wikidata.org/wiki/Q16466338",
+      "categorie": "banques"
+    },
+    {
+      "id": "monabanq",
+      "nom": "Monabanq",
+      "domaines": [
+        "monabanq.com"
+      ],
+      "siteOfficiel": "https://www.monabanq.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Monabanq",
+      "categorie": "banques"
+    },
+    {
+      "id": "ccf",
+      "nom": "CCF",
+      "ambigue": true,
+      "domaines": [
+        "ccf.fr"
+      ],
+      "siteOfficiel": "https://www.ccf.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Cr%C3%A9dit_commercial_de_France",
+      "categorie": "banques"
+    },
+    {
+      "id": "credit-cooperatif",
+      "nom": "Crédit Coopératif",
+      "domaines": [
+        "credit-cooperatif.coop"
+      ],
+      "siteOfficiel": "https://www.credit-cooperatif.coop/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Cr%C3%A9dit_coop%C3%A9ratif",
+      "categorie": "banques"
+    },
+    {
+      "id": "revolut",
+      "nom": "Revolut",
+      "domaines": [
+        "revolut.com"
+      ],
+      "siteOfficiel": "https://www.revolut.com/fr-FR/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Revolut",
+      "categorie": "banques"
+    },
+    {
+      "id": "n26",
+      "nom": "N26",
+      "domaines": [
+        "n26.com"
+      ],
+      "siteOfficiel": "https://n26.com/fr-fr",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/N26_(banque)",
+      "categorie": "banques"
+    },
+    {
+      "id": "nickel",
+      "nom": "Nickel",
+      "ambigue": true,
+      "domaines": [
+        "nickel.eu"
+      ],
+      "siteOfficiel": "https://nickel.eu/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Nickel_(service_de_paiement)",
+      "categorie": "banques"
+    },
+    {
+      "id": "paypal",
+      "nom": "PayPal",
+      "domaines": [
+        "paypal.com"
+      ],
+      "siteOfficiel": "https://www.paypal.com/fr/home",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/PayPal",
+      "categorie": "banques"
+    },
+    {
+      "id": "american-express",
+      "nom": "American Express",
+      "aliasAmbigus": [
+        "Amex"
+      ],
+      "domaines": [
+        "americanexpress.com",
+        "americanexpress.fr"
+      ],
+      "siteOfficiel": "https://www.americanexpress.com/fr-fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/American_Express",
+      "categorie": "banques"
+    },
+    {
+      "id": "cetelem",
+      "nom": "Cetelem",
+      "domaines": [
+        "cetelem.fr"
+      ],
+      "siteOfficiel": "https://www.cetelem.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Cetelem",
+      "categorie": "banques"
+    },
+    {
+      "id": "cofidis",
+      "nom": "Cofidis",
+      "domaines": [
+        "cofidis.fr",
+        "cofidis-business-solutions.fr",
+        "cofidis-recrute.fr"
+      ],
+      "siteOfficiel": "https://www.cofidis.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Cofidis",
+      "categorie": "banques"
+    },
+    {
+      "id": "sofinco",
+      "nom": "Sofinco",
+      "domaines": [
+        "sofinco.fr"
+      ],
+      "siteOfficiel": "https://www.sofinco.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Sofinco",
+      "categorie": "banques"
+    },
+    {
+      "id": "oney",
+      "nom": "Oney",
+      "domaines": [
+        "oney.fr",
+        "oney.com"
+      ],
+      "siteOfficiel": "https://www.oney.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Oney_Bank",
+      "categorie": "banques"
+    },
+    {
+      "id": "alain-afflelou",
+      "nom": "Alain Afflelou",
+      "alias": [
+        "Afflelou"
+      ],
+      "domaines": [
+        "afflelou.com"
+      ],
+      "siteOfficiel": "https://www.afflelou.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Alain_Afflelou_(entreprise)",
+      "categorie": "beaute-bijoux-optique"
+    },
+    {
+      "id": "histoire-d-or",
+      "nom": "Histoire d'Or",
+      "domaines": [
+        "histoiredor.com"
+      ],
+      "siteOfficiel": "https://www.histoiredor.com/fr_FR/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.histoiredor.com/fr_FR/notre-histoire/",
+      "categorie": "beaute-bijoux-optique"
+    },
+    {
+      "id": "krys",
+      "nom": "Krys",
+      "domaines": [
+        "krys.com",
+        "krys-group.com"
+      ],
+      "siteOfficiel": "https://www.krys.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Krys_Group",
+      "categorie": "beaute-bijoux-optique"
+    },
+    {
+      "id": "l-occitane-en-provence",
+      "nom": "L'Occitane en Provence",
+      "aliasAmbigus": [
+        "L'Occitane"
+      ],
+      "domaines": [
+        "loccitane.com"
+      ],
+      "siteOfficiel": "https://fr.loccitane.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/L%27Occitane_en_Provence",
+      "categorie": "beaute-bijoux-optique"
+    },
+    {
+      "id": "marionnaud",
+      "nom": "Marionnaud",
+      "domaines": [
+        "marionnaud.fr"
+      ],
+      "siteOfficiel": "https://www.marionnaud.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Marionnaud",
+      "categorie": "beaute-bijoux-optique"
+    },
+    {
+      "id": "maty",
+      "nom": "Maty",
+      "domaines": [
+        "maty.com"
+      ],
+      "siteOfficiel": "https://www.maty.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Maty_(entreprise)",
+      "categorie": "beaute-bijoux-optique"
+    },
+    {
+      "id": "nocibe",
+      "nom": "Nocibé",
+      "domaines": [
+        "nocibe.fr"
+      ],
+      "siteOfficiel": "https://www.nocibe.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Nocib%C3%A9",
+      "categorie": "beaute-bijoux-optique"
+    },
+    {
+      "id": "optic-2000",
+      "nom": "Optic 2000",
+      "domaines": [
+        "optic2000.com"
+      ],
+      "siteOfficiel": "https://www.optic2000.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Optic_2000",
+      "categorie": "beaute-bijoux-optique"
+    },
+    {
+      "id": "sephora",
+      "nom": "Sephora",
+      "domaines": [
+        "sephora.fr"
+      ],
+      "siteOfficiel": "https://www.sephora.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Sephora_(entreprise)",
+      "categorie": "beaute-bijoux-optique"
+    },
+    {
+      "id": "yves-rocher",
+      "nom": "Yves Rocher",
+      "domaines": [
+        "yves-rocher.fr"
+      ],
+      "siteOfficiel": "https://www.yves-rocher.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Yves_Rocher_(entreprise)",
+      "categorie": "beaute-bijoux-optique"
+    },
+    {
+      "id": "botanic",
+      "nom": "Botanic",
+      "ambigue": true,
+      "domaines": [
+        "botanic.com"
+      ],
+      "siteOfficiel": "https://www.botanic.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://informations-pratiques.org/articles/mon-compte-botanic.html",
+      "categorie": "bricolage-jardin"
+    },
+    {
+      "id": "brico-depot",
+      "nom": "Brico Dépôt",
+      "domaines": [
+        "bricodepot.fr"
+      ],
+      "siteOfficiel": "https://www.bricodepot.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Brico_D%C3%A9p%C3%B4t",
+      "categorie": "bricolage-jardin"
+    },
+    {
+      "id": "bricomarche",
+      "nom": "Bricomarché",
+      "domaines": [
+        "bricomarche.com"
+      ],
+      "siteOfficiel": "https://www.bricomarche.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.bricomarche.com/qui-sommes-nous",
+      "categorie": "bricolage-jardin"
+    },
+    {
+      "id": "castorama",
+      "nom": "Castorama",
+      "domaines": [
+        "castorama.fr"
+      ],
+      "siteOfficiel": "https://www.castorama.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Castorama",
+      "categorie": "bricolage-jardin"
+    },
+    {
+      "id": "gamm-vert",
+      "nom": "Gamm Vert",
+      "domaines": [
+        "gammvert.fr"
+      ],
+      "siteOfficiel": "https://www.gammvert.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Gamm_vert",
+      "categorie": "bricolage-jardin"
+    },
+    {
+      "id": "jardiland",
+      "nom": "Jardiland",
+      "domaines": [
+        "jardiland.com"
+      ],
+      "siteOfficiel": "https://www.jardiland.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Jardiland",
+      "categorie": "bricolage-jardin"
+    },
+    {
+      "id": "lapeyre",
+      "nom": "Lapeyre",
+      "ambigue": true,
+      "domaines": [
+        "lapeyre.fr"
+      ],
+      "siteOfficiel": "https://www.lapeyre.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.batiweb.com/actualites/acquisition/lapeyre-reprise-groupe-italien-mutares-49376",
+      "categorie": "bricolage-jardin"
+    },
+    {
+      "id": "leroy-merlin",
+      "nom": "Leroy Merlin",
+      "domaines": [
+        "leroymerlin.fr"
+      ],
+      "siteOfficiel": "https://www.leroymerlin.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Leroy_Merlin",
+      "categorie": "bricolage-jardin"
+    },
+    {
+      "id": "manomano",
+      "nom": "ManoMano",
+      "domaines": [
+        "manomano.fr"
+      ],
+      "siteOfficiel": "https://www.manomano.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.eu-startups.com/directory/manomano/",
+      "categorie": "bricolage-jardin"
+    },
+    {
+      "id": "mr-bricolage",
+      "nom": "Mr.Bricolage",
+      "alias": [
+        "Monsieur Bricolage"
+      ],
+      "domaines": [
+        "mr-bricolage.fr",
+        "mr-bricolage.com"
+      ],
+      "siteOfficiel": "https://www.mr-bricolage.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Mr_Bricolage",
+      "categorie": "bricolage-jardin"
+    },
+    {
+      "id": "truffaut",
+      "nom": "Truffaut",
+      "ambigue": true,
+      "domaines": [
+        "truffaut.com"
+      ],
+      "siteOfficiel": "https://www.truffaut.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.truffaut.com/mentions-legales",
+      "categorie": "bricolage-jardin"
+    },
+    {
+      "id": "weldom",
+      "nom": "Weldom",
+      "domaines": [
+        "weldom.fr"
+      ],
+      "siteOfficiel": "https://www.weldom.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.lsa-conso.fr/weldom/",
+      "categorie": "bricolage-jardin"
+    },
+    {
+      "id": "besson-chaussures",
+      "nom": "Besson Chaussures",
+      "alias": [
+        "Besson Shoes"
+      ],
+      "aliasAmbigus": [
+        "Besson"
+      ],
+      "domaines": [
+        "besson-shoes.com",
+        "besson-chaussures.com"
+      ],
+      "siteOfficiel": "https://www.besson-shoes.com/fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Besson_Chaussures",
+      "categorie": "chaussures"
+    },
+    {
+      "id": "bocage",
+      "nom": "Bocage",
+      "ambigue": true,
+      "domaines": [
+        "bocage.fr"
+      ],
+      "siteOfficiel": "https://www.bocage.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.commeuncamion.com/guide/marques/bocage/",
+      "categorie": "chaussures"
+    },
+    {
+      "id": "chaussea",
+      "nom": "Chaussea",
+      "domaines": [
+        "chaussea.com"
+      ],
+      "siteOfficiel": "https://www.chaussea.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Chaussea",
+      "categorie": "chaussures"
+    },
+    {
+      "id": "eram",
+      "nom": "Eram",
+      "domaines": [
+        "eram.fr"
+      ],
+      "siteOfficiel": "https://www.eram.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Eram",
+      "categorie": "chaussures"
+    },
+    {
+      "id": "kickers",
+      "nom": "Kickers",
+      "ambigue": true,
+      "domaines": [
+        "kickers.com"
+      ],
+      "siteOfficiel": "https://www.kickers.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Kickers",
+      "categorie": "chaussures"
+    },
+    {
+      "id": "mephisto",
+      "nom": "Mephisto",
+      "ambigue": true,
+      "domaines": [
+        "mephisto.com"
+      ],
+      "siteOfficiel": "https://www.mephisto.com/fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.wikidata.org/wiki/Q822975",
+      "categorie": "chaussures"
+    },
+    {
+      "id": "paraboot",
+      "nom": "Paraboot",
+      "domaines": [
+        "paraboot.com"
+      ],
+      "siteOfficiel": "https://www.paraboot.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Paraboot",
+      "categorie": "chaussures"
+    },
+    {
+      "id": "san-marina",
+      "nom": "San Marina",
+      "ambigue": true,
+      "domaines": [],
+      "venduePar": "chaussea",
+      "siteOfficiel": "https://www.chaussea.com/fr/marques/6291-san-marina.html",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.fashionnetwork.com/news/Chaussea-acquiert-le-nom-de-marque-san-marina-pour-la-faire-revivre,1517228.html",
+      "categorie": "chaussures"
+    },
+    {
+      "id": "sarenza",
+      "nom": "Sarenza",
+      "domaines": [
+        "sarenza.com"
+      ],
+      "siteOfficiel": "https://www.sarenza.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.groupe-beaumanoir.com/en/marque/sarenza-en/",
+      "categorie": "chaussures"
+    },
+    {
+      "id": "spartoo",
+      "nom": "Spartoo",
+      "domaines": [
+        "spartoo.com"
+      ],
+      "siteOfficiel": "https://www.spartoo.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Spartoo",
+      "categorie": "chaussures"
+    },
+    {
+      "id": "veja",
+      "nom": "Veja",
+      "ambigue": true,
+      "domaines": [
+        "veja-store.com"
+      ],
+      "siteOfficiel": "https://www.veja-store.com/fr_fr",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Veja_(marque)",
+      "categorie": "chaussures"
+    },
+    {
+      "id": "edf",
+      "nom": "EDF",
+      "ambigue": true,
+      "domaines": [
+        "edf.fr",
+        "edf.com"
+      ],
+      "siteOfficiel": "https://www.edf.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/%C3%89lectricit%C3%A9_de_France",
+      "categorie": "energie-eau"
+    },
+    {
+      "id": "engie",
+      "nom": "Engie",
+      "domaines": [
+        "engie.com",
+        "engie.fr",
+        "engie.be",
+        "engie.it"
+      ],
+      "siteOfficiel": "https://particuliers.engie.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Engie",
+      "categorie": "energie-eau"
+    },
+    {
+      "id": "totalenergies",
+      "nom": "TotalEnergies",
+      "domaines": [
+        "totalenergies.com",
+        "totalenergies.fr",
+        "totalenergies.be"
+      ],
+      "siteOfficiel": "https://www.totalenergies.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/TotalEnergies",
+      "categorie": "energie-eau"
+    },
+    {
+      "id": "enedis",
+      "nom": "Enedis",
+      "domaines": [
+        "enedis.fr"
+      ],
+      "siteOfficiel": "https://www.enedis.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Enedis",
+      "categorie": "energie-eau"
+    },
+    {
+      "id": "grdf",
+      "nom": "GRDF",
+      "domaines": [
+        "grdf.fr"
+      ],
+      "siteOfficiel": "https://www.grdf.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/GRDF",
+      "categorie": "energie-eau"
+    },
+    {
+      "id": "ekwateur",
+      "nom": "Ekwateur",
+      "domaines": [
+        "ekwateur.fr"
+      ],
+      "siteOfficiel": "https://ekwateur.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://www.wikidata.org/wiki/Q56310803",
+      "categorie": "energie-eau"
+    },
+    {
+      "id": "butagaz",
+      "nom": "Butagaz",
+      "domaines": [
+        "butagaz.fr"
+      ],
+      "siteOfficiel": "https://www.butagaz.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Butagaz",
+      "categorie": "energie-eau"
+    },
+    {
+      "id": "veolia",
+      "nom": "Veolia",
+      "domaines": [
+        "veolia.fr",
+        "veolia.com"
+      ],
+      "siteOfficiel": "https://www.eau.veolia.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Veolia",
+      "categorie": "energie-eau"
+    },
+    {
+      "id": "tati",
+      "nom": "Tati",
+      "ambigue": true,
+      "fermee": true,
+      "domaines": [],
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Tati_(entreprise)",
+      "categorie": "fermees"
+    },
+    {
+      "id": "cdiscount",
+      "nom": "Cdiscount",
+      "domaines": [
+        "cdiscount.com"
+      ],
+      "siteOfficiel": "https://www.cdiscount.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.plesio.fr/",
+      "categorie": "grands-magasins-vente-en-ligne"
+    },
+    {
+      "id": "galeries-lafayette",
+      "nom": "Galeries Lafayette",
+      "domaines": [
+        "galerieslafayette.com",
+        "groupegalerieslafayette.com"
+      ],
+      "siteOfficiel": "https://www.galerieslafayette.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.galerieslafayette.com/services/conditions-generales-utilisation",
+      "categorie": "grands-magasins-vente-en-ligne"
+    },
+    {
+      "id": "leboncoin",
+      "nom": "Leboncoin",
+      "domaines": [
+        "leboncoin.fr"
+      ],
+      "siteOfficiel": "https://www.leboncoin.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://adevinta.com/brand/leboncoin",
+      "categorie": "grands-magasins-vente-en-ligne"
+    },
+    {
+      "id": "printemps",
+      "nom": "Printemps",
+      "ambigue": true,
+      "domaines": [
+        "printemps.com",
+        "groupe-printemps.com"
+      ],
+      "siteOfficiel": "https://www.printemps.com/fr/fr",
+      "verifieLe": "2026-12-07",
+      "source": "https://en.wikipedia.org/wiki/Printemps",
+      "categorie": "grands-magasins-vente-en-ligne"
+    },
+    {
+      "id": "showroomprive",
+      "nom": "Showroomprivé",
+      "domaines": [
+        "showroomprive.com",
+        "showroomprivegroup.com"
+      ],
+      "siteOfficiel": "https://www.showroomprive.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://static.cedex.it.showroomprive.com/v3/0/docs/CGV/Showroomprive.com_CGV_Marketplace.pdf?v=1",
+      "categorie": "grands-magasins-vente-en-ligne"
+    },
+    {
+      "id": "veepee",
+      "nom": "Veepee",
+      "domaines": [
+        "veepee.fr",
+        "veepee.com"
+      ],
+      "siteOfficiel": "https://www.veepee.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://en.wikipedia.org/wiki/Veepee",
+      "categorie": "grands-magasins-vente-en-ligne"
+    },
+    {
+      "id": "vinted",
+      "nom": "Vinted",
+      "domaines": [
+        "vinted.fr",
+        "vinted.com"
+      ],
+      "siteOfficiel": "https://www.vinted.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.vinted.fr/help/terms",
+      "categorie": "grands-magasins-vente-en-ligne"
+    },
+    {
+      "id": "back-market",
+      "nom": "Back Market",
+      "domaines": [
+        "backmarket.fr",
+        "backmarket.com"
+      ],
+      "siteOfficiel": "https://www.backmarket.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.backmarket.fr/fr-fr/legal/other-information",
+      "categorie": "high-tech-electromenager"
+    },
+    {
+      "id": "boulanger",
+      "nom": "Boulanger",
+      "ambigue": true,
+      "domaines": [
+        "boulanger.com"
+      ],
+      "siteOfficiel": "https://www.boulanger.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.boulanger.com/evenement/infos-legales",
+      "categorie": "high-tech-electromenager"
+    },
+    {
+      "id": "darty",
+      "nom": "Darty",
+      "domaines": [
+        "darty.com"
+      ],
+      "siteOfficiel": "https://www.darty.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.darty.com/services/informations/accessibilite/declaration-web",
+      "categorie": "high-tech-electromenager"
+    },
+    {
+      "id": "electro-depot",
+      "nom": "Electro Dépôt",
+      "domaines": [
+        "electrodepot.fr",
+        "electrodepot.be"
+      ],
+      "siteOfficiel": "https://www.electrodepot.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.boulanger.com/info/corporate/presentation",
+      "categorie": "high-tech-electromenager"
+    },
+    {
+      "id": "fnac",
+      "nom": "Fnac",
+      "domaines": [
+        "fnac.com",
+        "fnacpro.com"
+      ],
+      "siteOfficiel": "https://www.fnac.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.fnacdarty.com/en/group/",
+      "categorie": "high-tech-electromenager"
+    },
+    {
+      "id": "ldlc",
+      "nom": "LDLC",
+      "domaines": [
+        "ldlc.com",
+        "groupe-ldlc.com",
+        "ldlc.pro"
+      ],
+      "siteOfficiel": "https://www.ldlc.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://live.euronext.com/en/ipo-showcase/groupe-ldlc-sa",
+      "categorie": "high-tech-electromenager"
+    },
+    {
+      "id": "materiel-net",
+      "nom": "Materiel.net",
+      "domaines": [
+        "materiel.net"
+      ],
+      "siteOfficiel": "https://www.materiel.net/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.groupe-ldlc.com/",
+      "categorie": "high-tech-electromenager"
+    },
+    {
+      "id": "moulinex",
+      "nom": "Moulinex",
+      "domaines": [
+        "moulinex.fr",
+        "moulinex.com"
+      ],
+      "siteOfficiel": "https://www.moulinex.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://en.wikipedia.org/wiki/Moulinex",
+      "categorie": "high-tech-electromenager"
+    },
+    {
+      "id": "rowenta",
+      "nom": "Rowenta",
+      "domaines": [
+        "rowenta.fr",
+        "rowenta.com"
+      ],
+      "siteOfficiel": "https://www.rowenta.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.avis-verifies.com/avis-clients/rowenta.fr",
+      "categorie": "high-tech-electromenager"
+    },
+    {
+      "id": "rue-du-commerce",
+      "nom": "Rue du Commerce",
+      "ambigue": true,
+      "domaines": [
+        "rueducommerce.fr"
+      ],
+      "siteOfficiel": "https://www.rueducommerce.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.groupe-ldlc.com/",
+      "categorie": "high-tech-electromenager"
+    },
+    {
+      "id": "tefal",
+      "nom": "Tefal",
+      "domaines": [
+        "tefal.fr",
+        "tefal.com"
+      ],
+      "siteOfficiel": "https://www.tefal.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.tefal.fr/",
+      "categorie": "high-tech-electromenager"
+    },
+    {
+      "id": "ubaldi",
+      "nom": "Ubaldi",
+      "domaines": [
+        "ubaldi.com"
+      ],
+      "siteOfficiel": "https://www.ubaldi.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.linkedin.com/company/ubaldi-com",
+      "categorie": "high-tech-electromenager"
+    },
+    {
+      "id": "cultura",
+      "nom": "Cultura",
+      "ambigue": true,
+      "domaines": [
+        "cultura.com"
+      ],
+      "siteOfficiel": "https://www.cultura.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Cultura",
+      "categorie": "jouets-loisirs"
+    },
+    {
+      "id": "joueclub",
+      "nom": "JouéClub",
+      "domaines": [
+        "joueclub.fr"
+      ],
+      "siteOfficiel": "https://www.joueclub.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.avis-verifies.com/avis-clients/joueclub.fr",
+      "categorie": "jouets-loisirs"
+    },
+    {
+      "id": "king-jouet",
+      "nom": "King Jouet",
+      "domaines": [
+        "king-jouet.com"
+      ],
+      "siteOfficiel": "https://www.king-jouet.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/King_Jouet",
+      "categorie": "jouets-loisirs"
+    },
+    {
+      "id": "la-grande-recre",
+      "nom": "La Grande Récré",
+      "domaines": [
+        "lagranderecre.fr"
+      ],
+      "siteOfficiel": "https://www.lagranderecre.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/La_Grande_R%C3%A9cr%C3%A9_(magasin)",
+      "categorie": "jouets-loisirs"
+    },
+    {
+      "id": "nature-decouvertes",
+      "nom": "Nature & Découvertes",
+      "alias": [
+        "Nature et Découvertes"
+      ],
+      "domaines": [
+        "natureetdecouvertes.com"
+      ],
+      "siteOfficiel": "https://www.natureetdecouvertes.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Nature_%26_D%C3%A9couvertes",
+      "categorie": "jouets-loisirs"
+    },
+    {
+      "id": "la-poste",
+      "nom": "La Poste",
+      "ambigue": true,
+      "domaines": [
+        "laposte.fr",
+        "laposte.net",
+        "lapostegroupe.com"
+      ],
+      "siteOfficiel": "https://www.laposte.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/La_Poste_(entreprise_fran%C3%A7aise)",
+      "categorie": "livraison"
+    },
+    {
+      "id": "colissimo",
+      "nom": "Colissimo",
+      "domaines": [
+        "colissimo.fr"
+      ],
+      "venduePar": "la-poste",
+      "siteOfficiel": "https://www.laposte.fr/colissimo",
+      "verifieLe": "2026-12-08",
+      "source": "https://www.wikidata.org/wiki/Q2982681",
+      "categorie": "livraison"
+    },
+    {
+      "id": "chronopost",
+      "nom": "Chronopost",
+      "domaines": [
+        "chronopost.fr"
+      ],
+      "siteOfficiel": "https://www.chronopost.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Chronopost",
+      "categorie": "livraison"
+    },
+    {
+      "id": "mondial-relay",
+      "nom": "Mondial Relay",
+      "domaines": [
+        "mondialrelay.fr",
+        "mondialrelay.com",
+        "mondialrelay.be"
+      ],
+      "siteOfficiel": "https://www.mondialrelay.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Mondial_Relay",
+      "categorie": "livraison"
+    },
+    {
+      "id": "relais-colis",
+      "nom": "Relais Colis",
+      "ambigue": true,
+      "domaines": [
+        "relaiscolis.com"
+      ],
+      "siteOfficiel": "https://www.relaiscolis.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Relais_Colis",
+      "categorie": "livraison"
+    },
+    {
+      "id": "colis-prive",
+      "nom": "Colis Privé",
+      "ambigue": true,
+      "domaines": [
+        "colisprive.com",
+        "colisprive.fr",
+        "colisprive-store.com"
+      ],
+      "siteOfficiel": "https://colisprive.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Colis_Priv%C3%A9",
+      "categorie": "livraison"
+    },
+    {
+      "id": "dpd",
+      "nom": "DPD",
+      "ambigue": true,
+      "domaines": [
+        "dpd.com",
+        "dpd.fr"
+      ],
+      "siteOfficiel": "https://www.dpd.com/fr/fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Geopost",
+      "categorie": "livraison"
+    },
+    {
+      "id": "dhl",
+      "nom": "DHL",
+      "domaines": [
+        "dhl.com"
+      ],
+      "extensions": [
+        "dhl"
+      ],
+      "siteOfficiel": "https://www.dhl.com/fr-fr/home.html",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/DHL",
+      "categorie": "livraison"
+    },
+    {
+      "id": "ups",
+      "nom": "UPS",
+      "ambigue": true,
+      "domaines": [
+        "ups.com"
+      ],
+      "siteOfficiel": "https://www.ups.com/fr/fr/home",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/United_Parcel_Service",
+      "categorie": "livraison"
+    },
+    {
+      "id": "fedex",
+      "nom": "FedEx",
+      "domaines": [
+        "fedex.com"
+      ],
+      "siteOfficiel": "https://www.fedex.com/fr-fr/home.html",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/FedEx",
+      "categorie": "livraison"
+    },
+    {
+      "id": "gls",
+      "nom": "GLS",
+      "ambigue": true,
+      "domaines": [
+        "gls-group.com",
+        "gls-group.eu"
+      ],
+      "siteOfficiel": "https://gls-group.com/FR/fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/General_Logistics_Systems",
+      "categorie": "livraison"
+    },
+    {
+      "id": "chanel",
+      "nom": "Chanel",
+      "domaines": [
+        "chanel.com"
+      ],
+      "siteOfficiel": "https://www.chanel.com/fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Chanel",
+      "categorie": "luxe"
+    },
+    {
+      "id": "dior",
+      "nom": "Dior",
+      "alias": [
+        "Christian Dior"
+      ],
+      "domaines": [
+        "dior.com"
+      ],
+      "siteOfficiel": "https://www.dior.com/fr_fr",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Christian_Dior_(entreprise)",
+      "categorie": "luxe"
+    },
+    {
+      "id": "hermes",
+      "nom": "Hermès",
+      "ambigue": true,
+      "domaines": [
+        "hermes.com"
+      ],
+      "siteOfficiel": "https://www.hermes.com/fr/fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Herm%C3%A8s_(entreprise)",
+      "categorie": "luxe"
+    },
+    {
+      "id": "lancel",
+      "nom": "Lancel",
+      "domaines": [
+        "lancel.com"
+      ],
+      "siteOfficiel": "https://www.lancel.com/fr",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Lancel",
+      "categorie": "luxe"
+    },
+    {
+      "id": "longchamp",
+      "nom": "Longchamp",
+      "ambigue": true,
+      "domaines": [
+        "longchamp.com"
+      ],
+      "siteOfficiel": "https://www.longchamp.com/fr/fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Longchamp_(entreprise)",
+      "categorie": "luxe"
+    },
+    {
+      "id": "louis-vuitton",
+      "nom": "Louis Vuitton",
+      "alias": [
+        "Vuitton"
+      ],
+      "domaines": [
+        "louisvuitton.com"
+      ],
+      "siteOfficiel": "https://fr.louisvuitton.com/fra-fr/homepage",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Louis_Vuitton",
+      "categorie": "luxe"
+    },
+    {
+      "id": "alinea",
+      "nom": "Alinéa",
+      "ambigue": true,
+      "domaines": [
+        "alinea.com"
+      ],
+      "siteOfficiel": "https://www.alinea.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://lexpress-franchise.com/actualites/alinea-grand-retour-apres-liquidation/",
+      "categorie": "maison"
+    },
+    {
+      "id": "but",
+      "nom": "But",
+      "ambigue": true,
+      "domaines": [
+        "but.fr"
+      ],
+      "siteOfficiel": "https://www.but.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/But_(entreprise)",
+      "categorie": "maison"
+    },
+    {
+      "id": "camif",
+      "nom": "Camif",
+      "domaines": [
+        "camif.fr"
+      ],
+      "siteOfficiel": "https://www.camif.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Camif",
+      "categorie": "maison"
+    },
+    {
+      "id": "centrakor",
+      "nom": "Centrakor",
+      "domaines": [
+        "centrakor.com"
+      ],
+      "siteOfficiel": "https://www.centrakor.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.bible-marques.fr/centrakor.html",
+      "categorie": "maison"
+    },
+    {
+      "id": "conforama",
+      "nom": "Conforama",
+      "domaines": [
+        "conforama.fr"
+      ],
+      "siteOfficiel": "https://www.conforama.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Conforama",
+      "categorie": "maison"
+    },
+    {
+      "id": "cuisinella",
+      "nom": "Cuisinella",
+      "domaines": [
+        "ma.cuisinella"
+      ],
+      "extensions": [
+        "cuisinella"
+      ],
+      "siteOfficiel": "https://ma.cuisinella/fr",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.iana.org/domains/root/db/cuisinella.html",
+      "categorie": "maison"
+    },
+    {
+      "id": "cuisines-schmidt",
+      "nom": "Cuisines Schmidt",
+      "aliasAmbigus": [
+        "Schmidt"
+      ],
+      "domaines": [
+        "home-design.schmidt",
+        "groupe.schmidt"
+      ],
+      "extensions": [
+        "schmidt"
+      ],
+      "siteOfficiel": "https://www.home-design.schmidt/fr-fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.iana.org/domains/root/db/schmidt.html",
+      "categorie": "maison"
+    },
+    {
+      "id": "gifi",
+      "nom": "Gifi",
+      "domaines": [
+        "gifi.fr"
+      ],
+      "siteOfficiel": "https://www.gifi.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.gifi.fr/",
+      "categorie": "maison"
+    },
+    {
+      "id": "habitat",
+      "nom": "Habitat",
+      "ambigue": true,
+      "domaines": [
+        "habitat.fr"
+      ],
+      "siteOfficiel": "https://www.habitat.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.quechoisir.org/actualite-liquidation-d-habitat-la-marque-relancee-les-victimes-oubliees-n176522/",
+      "categorie": "maison"
+    },
+    {
+      "id": "la-foir-fouille",
+      "nom": "La Foir'Fouille",
+      "alias": [
+        "Foir'Fouille"
+      ],
+      "domaines": [
+        "lafoirfouille.fr"
+      ],
+      "siteOfficiel": "https://www.lafoirfouille.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/La_Foir'Fouille",
+      "categorie": "maison"
+    },
+    {
+      "id": "made-com",
+      "nom": "Made.com",
+      "domaines": [
+        "made.com"
+      ],
+      "siteOfficiel": "https://www.made.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.quechoisir.org/actualite-faillite-de-made-com-des-centaines-de-victimes-sur-le-carreau-n103887/",
+      "categorie": "maison"
+    },
+    {
+      "id": "maisons-du-monde",
+      "nom": "Maisons du Monde",
+      "domaines": [
+        "maisonsdumonde.com"
+      ],
+      "siteOfficiel": "https://www.maisonsdumonde.com/FR/fr",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Maisons_du_Monde",
+      "categorie": "maison"
+    },
+    {
+      "id": "mobalpa",
+      "nom": "Mobalpa",
+      "domaines": [
+        "mobalpa.fr",
+        "mobalpa.com"
+      ],
+      "siteOfficiel": "https://www.mobalpa.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Mobalpa",
+      "categorie": "maison"
+    },
+    {
+      "id": "roche-bobois",
+      "nom": "Roche Bobois",
+      "domaines": [
+        "roche-bobois.com"
+      ],
+      "siteOfficiel": "https://www.roche-bobois.com/fr-FR/",
+      "verifieLe": "2026-12-07",
+      "source": "https://en.wikipedia.org/wiki/Roche_Bobois",
+      "categorie": "maison"
+    },
+    {
+      "id": "stokomani",
+      "nom": "Stokomani",
+      "domaines": [
+        "stokomani.fr"
+      ],
+      "siteOfficiel": "https://www.stokomani.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.signal-arnaques.com/scam/view/956835",
+      "categorie": "maison"
+    },
+    {
+      "id": "aigle",
+      "nom": "Aigle",
+      "ambigue": true,
+      "domaines": [
+        "aigle.com"
+      ],
+      "siteOfficiel": "https://www.aigle.com/fr/fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Aigle_(entreprise)",
+      "categorie": "mode"
+    },
+    {
+      "id": "armor-lux",
+      "nom": "Armor-Lux",
+      "domaines": [
+        "armorlux.com"
+      ],
+      "siteOfficiel": "https://www.armorlux.com/fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Armor-Lux",
+      "categorie": "mode"
+    },
+    {
+      "id": "blancheporte",
+      "nom": "Blancheporte",
+      "domaines": [
+        "blancheporte.fr"
+      ],
+      "siteOfficiel": "https://www.blancheporte.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Blancheporte",
+      "categorie": "mode"
+    },
+    {
+      "id": "bonobo-jeans",
+      "nom": "Bonobo Jeans",
+      "alias": [
+        "Bonobo Planet"
+      ],
+      "aliasAmbigus": [
+        "Bonobo"
+      ],
+      "domaines": [
+        "bonoboplanet.com",
+        "bonobojeans.com"
+      ],
+      "siteOfficiel": "https://www.bonoboplanet.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.groupe-beaumanoir.com/en/marque/bonobo-en/",
+      "categorie": "mode"
+    },
+    {
+      "id": "cache-cache",
+      "nom": "Cache Cache",
+      "ambigue": true,
+      "domaines": [
+        "cache-cache.fr"
+      ],
+      "siteOfficiel": "https://www.cache-cache.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.linkedin.com/company/cache-cache",
+      "categorie": "mode"
+    },
+    {
+      "id": "camaieu",
+      "nom": "Camaïeu",
+      "ambigue": true,
+      "domaines": [
+        "camaieu.fr"
+      ],
+      "siteOfficiel": "https://www.camaieu.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.retaildetail.eu/news/fashion/celio-buys-camaieu-brand/",
+      "categorie": "mode"
+    },
+    {
+      "id": "celio",
+      "nom": "Celio",
+      "domaines": [
+        "celio.com"
+      ],
+      "siteOfficiel": "https://www.celio.com/fr-fr",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Celio",
+      "categorie": "mode"
+    },
+    {
+      "id": "cyrillus",
+      "nom": "Cyrillus",
+      "domaines": [
+        "cyrillus.fr"
+      ],
+      "siteOfficiel": "https://www.cyrillus.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Cyrillus",
+      "categorie": "mode"
+    },
+    {
+      "id": "damart",
+      "nom": "Damart",
+      "domaines": [
+        "damart.fr"
+      ],
+      "siteOfficiel": "https://www.damart.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Damart",
+      "categorie": "mode"
+    },
+    {
+      "id": "etam",
+      "nom": "Etam",
+      "domaines": [
+        "etam.com",
+        "etam-groupe.com"
+      ],
+      "siteOfficiel": "https://www.etam.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Etam",
+      "categorie": "mode"
+    },
+    {
+      "id": "gap",
+      "nom": "Gap",
+      "ambigue": true,
+      "domaines": [
+        "gap-france.fr",
+        "gap.com"
+      ],
+      "siteOfficiel": "https://www.gap-france.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://www.gap.com/Asset_Archive/AllBrands/franchiseLandingPages/gap/franchiseLanding-gap-fr.html",
+      "categorie": "mode"
+    },
+    {
+      "id": "gemo",
+      "nom": "Gémo",
+      "domaines": [
+        "gemo.fr"
+      ],
+      "siteOfficiel": "https://www.gemo.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/G%C3%A9mo",
+      "categorie": "mode"
+    },
+    {
+      "id": "ikks",
+      "nom": "IKKS",
+      "domaines": [
+        "ikks.com"
+      ],
+      "siteOfficiel": "https://www.ikks.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/IKKS",
+      "categorie": "mode"
+    },
+    {
+      "id": "jacadi",
+      "nom": "Jacadi",
+      "domaines": [
+        "jacadi.fr"
+      ],
+      "siteOfficiel": "https://www.jacadi.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Jacadi",
+      "categorie": "mode"
+    },
+    {
+      "id": "jennyfer",
+      "nom": "Jennyfer",
+      "alias": [
+        "Don't Call Me Jennyfer"
+      ],
+      "domaines": [
+        "jennyfer.com"
+      ],
+      "siteOfficiel": "https://www.jennyfer.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.fashionnetwork.com/news/Beaumanoir-fait-revivre-jennyfer-chez-vib-s,1860242.html",
+      "categorie": "mode"
+    },
+    {
+      "id": "jules",
+      "nom": "Jules",
+      "ambigue": true,
+      "domaines": [
+        "jules.com"
+      ],
+      "siteOfficiel": "https://www.jules.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Jules_(enseigne)",
+      "categorie": "mode"
+    },
+    {
+      "id": "kiabi",
+      "nom": "Kiabi",
+      "domaines": [
+        "kiabi.com",
+        "kiabi.be"
+      ],
+      "siteOfficiel": "https://www.kiabi.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Kiabi",
+      "categorie": "mode"
+    },
+    {
+      "id": "kookai",
+      "nom": "Kookaï",
+      "domaines": [
+        "kookai.fr"
+      ],
+      "siteOfficiel": "https://kookai.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.fashionnetwork.com/news/Kookai-reprise-par-le-groupe-antonelle-un-jour-ailleurs,1582260.html",
+      "categorie": "mode"
+    },
+    {
+      "id": "la-halle",
+      "nom": "La Halle",
+      "ambigue": true,
+      "domaines": [
+        "lahalle.com"
+      ],
+      "siteOfficiel": "https://www.lahalle.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/La_Halle_(pr%C3%AAt-%C3%A0-porter)",
+      "categorie": "mode"
+    },
+    {
+      "id": "la-redoute",
+      "nom": "La Redoute",
+      "ambigue": true,
+      "domaines": [
+        "laredoute.fr"
+      ],
+      "siteOfficiel": "https://www.laredoute.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/La_Redoute_(entreprise)",
+      "categorie": "mode"
+    },
+    {
+      "id": "lacoste",
+      "nom": "Lacoste",
+      "ambigue": true,
+      "domaines": [
+        "lacoste.com"
+      ],
+      "siteOfficiel": "https://www.lacoste.com/fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Lacoste_(entreprise)",
+      "categorie": "mode"
+    },
+    {
+      "id": "maje",
+      "nom": "Maje",
+      "domaines": [
+        "maje.com"
+      ],
+      "siteOfficiel": "https://fr.maje.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Maje",
+      "categorie": "mode"
+    },
+    {
+      "id": "naf-naf",
+      "nom": "Naf Naf",
+      "domaines": [
+        "nafnaf.com"
+      ],
+      "siteOfficiel": "https://www.nafnaf.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.fashionnetwork.com/news/Naf-naf-va-revenir-a-la-vie-a-la-halle,1840451.html",
+      "categorie": "mode"
+    },
+    {
+      "id": "okaidi",
+      "nom": "Okaïdi",
+      "domaines": [
+        "okaidi.fr",
+        "okaidi.com"
+      ],
+      "siteOfficiel": "https://www.okaidi.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Oka%C3%AFdi",
+      "categorie": "mode"
+    },
+    {
+      "id": "petit-bateau",
+      "nom": "Petit Bateau",
+      "ambigue": true,
+      "domaines": [
+        "petit-bateau.fr",
+        "petit-bateau.com"
+      ],
+      "siteOfficiel": "https://www.petit-bateau.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Petit_Bateau",
+      "categorie": "mode"
+    },
+    {
+      "id": "pimkie",
+      "nom": "Pimkie",
+      "domaines": [
+        "pimkie.fr",
+        "pimkie.com"
+      ],
+      "siteOfficiel": "https://www.pimkie.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Pimkie",
+      "categorie": "mode"
+    },
+    {
+      "id": "promod",
+      "nom": "Promod",
+      "domaines": [
+        "promod.fr",
+        "promod.com"
+      ],
+      "siteOfficiel": "https://www.promod.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Promod",
+      "categorie": "mode"
+    },
+    {
+      "id": "saint-james",
+      "nom": "Saint James",
+      "ambigue": true,
+      "domaines": [
+        "saint-james.com"
+      ],
+      "siteOfficiel": "https://fr.saint-james.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Saint_James_(entreprise)",
+      "categorie": "mode"
+    },
+    {
+      "id": "sandro-paris",
+      "nom": "Sandro Paris",
+      "aliasAmbigus": [
+        "Sandro"
+      ],
+      "domaines": [
+        "sandro-paris.com"
+      ],
+      "siteOfficiel": "https://fr.sandro-paris.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.sandro-paris.com/fr/femme/nouveautes/",
+      "categorie": "mode"
+    },
+    {
+      "id": "sergent-major",
+      "nom": "Sergent Major",
+      "ambigue": true,
+      "domaines": [
+        "sergent-major.com"
+      ],
+      "siteOfficiel": "https://www.sergent-major.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Sergent_Major_(entreprise)",
+      "categorie": "mode"
+    },
+    {
+      "id": "sezane",
+      "nom": "Sézane",
+      "domaines": [
+        "sezane.com"
+      ],
+      "siteOfficiel": "https://www.sezane.com/fr",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/S%C3%A9zane",
+      "categorie": "mode"
+    },
+    {
+      "id": "tape-a-l-oeil",
+      "nom": "Tape à l'œil",
+      "alias": [
+        "TAO Kids"
+      ],
+      "ambigue": true,
+      "domaines": [
+        "taokids.com"
+      ],
+      "siteOfficiel": "https://www.taokids.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Tape_%C3%A0_l%27%C5%93il",
+      "categorie": "mode"
+    },
+    {
+      "id": "undiz",
+      "nom": "Undiz",
+      "domaines": [
+        "undiz.com"
+      ],
+      "siteOfficiel": "https://www.undiz.com/fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://etam-groupe.com/nos-marques/undiz/",
+      "categorie": "mode"
+    },
+    {
+      "id": "vertbaudet",
+      "nom": "Vertbaudet",
+      "domaines": [
+        "vertbaudet.fr"
+      ],
+      "siteOfficiel": "https://www.vertbaudet.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Vertbaudet",
+      "categorie": "mode"
+    },
+    {
+      "id": "zadig-voltaire",
+      "nom": "Zadig & Voltaire",
+      "alias": [
+        "Zadig et Voltaire"
+      ],
+      "domaines": [
+        "zadig-et-voltaire.com"
+      ],
+      "siteOfficiel": "https://zadig-et-voltaire.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Zadig_%26_Voltaire",
+      "categorie": "mode"
+    },
+    {
+      "id": "orange",
+      "nom": "Orange",
+      "ambigue": true,
+      "domaines": [
+        "orange.fr",
+        "orange.com"
+      ],
+      "siteOfficiel": "https://www.orange.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Orange_(entreprise)",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "sosh",
+      "nom": "Sosh",
+      "domaines": [
+        "sosh.fr",
+        "sosh.re",
+        "soshcaraibe.fr"
+      ],
+      "siteOfficiel": "https://www.sosh.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Sosh",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "sfr",
+      "nom": "SFR",
+      "ambigue": true,
+      "domaines": [
+        "sfr.fr",
+        "sfrbusiness.fr"
+      ],
+      "siteOfficiel": "https://www.sfr.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/SFR",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "red-by-sfr",
+      "nom": "RED by SFR",
+      "domaines": [
+        "red-by-sfr.fr"
+      ],
+      "siteOfficiel": "https://www.red-by-sfr.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/RED_by_SFR",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "bouygues-telecom",
+      "nom": "Bouygues Telecom",
+      "aliasAmbigus": [
+        "Bouygues"
+      ],
+      "domaines": [
+        "bouyguestelecom.fr",
+        "bouyguestelecom-pro.fr",
+        "bouyguestelecom-entreprises.fr"
+      ],
+      "siteOfficiel": "https://www.bouyguestelecom.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Bouygues_Telecom",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "free",
+      "nom": "Free",
+      "alias": [
+        "Free Mobile"
+      ],
+      "ambigue": true,
+      "domaines": [
+        "free.fr",
+        "free.re"
+      ],
+      "siteOfficiel": "https://www.free.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Free_(entreprise)",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "freebox",
+      "nom": "Freebox",
+      "domaines": [
+        "freebox.fr"
+      ],
+      "venduePar": "free",
+      "siteOfficiel": "https://www.free.fr/freebox/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Freebox",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "la-poste-mobile",
+      "nom": "La Poste Mobile",
+      "domaines": [
+        "lapostemobile.fr"
+      ],
+      "siteOfficiel": "https://www.lapostemobile.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/La_Poste_Mobile",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "nrj-mobile",
+      "nom": "NRJ Mobile",
+      "domaines": [
+        "nrjmobile.fr"
+      ],
+      "siteOfficiel": "https://www.nrjmobile.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/NRJ_Mobile",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "lebara",
+      "nom": "Lebara",
+      "domaines": [
+        "lebara.fr"
+      ],
+      "siteOfficiel": "https://www.lebara.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Lebara",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "lycamobile",
+      "nom": "Lycamobile",
+      "alias": [
+        "Lyca Mobile"
+      ],
+      "domaines": [
+        "lycamobile.fr",
+        "lycamobile.com"
+      ],
+      "siteOfficiel": "https://www.lycamobile.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Lycamobile",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "prixtel",
+      "nom": "Prixtel",
+      "domaines": [
+        "prixtel.com"
+      ],
+      "siteOfficiel": "https://www.prixtel.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Prixtel",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "coriolis-telecom",
+      "nom": "Coriolis Télécom",
+      "aliasAmbigus": [
+        "Coriolis"
+      ],
+      "domaines": [
+        "coriolis.com"
+      ],
+      "siteOfficiel": "https://www.coriolis.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Coriolis_T%C3%A9l%C3%A9com",
+      "categorie": "operateurs"
+    },
+    {
+      "id": "amazon",
+      "nom": "Amazon",
+      "alias": [
+        "Amazon Prime",
+        "Prime Video"
+      ],
+      "fauxAmis": [
+        "amazone",
+        "amazonie",
+        "amazonia",
+        "amazonas",
+        "amazonite",
+        "amazonaws"
+      ],
+      "domaines": [
+        "amazon.fr",
+        "amazon.com",
+        "amazon.de",
+        "amazon.co.uk",
+        "amazon.es",
+        "amazon.it",
+        "amazon.nl",
+        "amazon.com.be",
+        "amazon.se",
+        "amazon.ca",
+        "amazon.com.mx",
+        "amazon.com.br",
+        "amazon.com.au",
+        "amazon.co.jp",
+        "amazon.in",
+        "amazon.ae",
+        "amazon.sa",
+        "amazon.sg",
+        "aboutamazon.fr",
+        "aboutamazon.com",
+        "aboutamazon.eu",
+        "aboutamazon.co.uk",
+        "aboutamazon.de",
+        "aboutamazon.es",
+        "aboutamazon.it",
+        "amazon.jobs",
+        "primevideo.com"
+      ],
+      "siteOfficiel": "https://www.amazon.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Amazon",
+      "categorie": "services-en-ligne"
+    },
+    {
+      "id": "netflix",
+      "nom": "Netflix",
+      "domaines": [
+        "netflix.com",
+        "netflix.net",
+        "netflix.shop"
+      ],
+      "siteOfficiel": "https://www.netflix.com/fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://www.wikidata.org/wiki/Q907311",
+      "categorie": "services-en-ligne"
+    },
+    {
+      "id": "disney",
+      "nom": "Disney",
+      "alias": [
+        "Disney Plus",
+        "Disneyland Paris"
+      ],
+      "domaines": [
+        "disney.fr",
+        "disney.com",
+        "disney.be",
+        "disney.co.uk",
+        "disney.de",
+        "disney.es",
+        "disney.it",
+        "disney.nl",
+        "disneyplus.com",
+        "disneylandparis.com",
+        "disneylandparis.fr",
+        "disneylandparisandyou.com",
+        "disneystore.fr",
+        "disneystore.com",
+        "shopdisney.com",
+        "thewaltdisneycompany.com",
+        "thewaltdisneycompany.eu",
+        "disneycareers.com",
+        "disneytermsofuse.com",
+        "go.com"
+      ],
+      "siteOfficiel": "https://www.disney.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/The_Walt_Disney_Company",
+      "categorie": "services-en-ligne"
+    },
+    {
+      "id": "canal-plus",
+      "nom": "Canal+",
+      "alias": [
+        "Canal Plus",
+        "myCANAL"
+      ],
+      "ambigue": true,
+      "domaines": [
+        "canalplus.com",
+        "mycanal.fr",
+        "canalplusgroup.com",
+        "canalplus-caraibes.com",
+        "canalplus-caledonie.com"
+      ],
+      "siteOfficiel": "https://www.canalplus.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Canal%2B",
+      "categorie": "services-en-ligne"
+    },
+    {
+      "id": "spotify",
+      "nom": "Spotify",
+      "domaines": [
+        "spotify.com"
+      ],
+      "siteOfficiel": "https://www.spotify.com/fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Spotify",
+      "categorie": "services-en-ligne"
+    },
+    {
+      "id": "deezer",
+      "nom": "Deezer",
+      "domaines": [
+        "deezer.com",
+        "fr.deezercommunity.com",
+        "deezer-investors.com",
+        "newsroom-deezer.com",
+        "thebackstage-deezer.com"
+      ],
+      "siteOfficiel": "https://www.deezer.com/fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Deezer",
+      "categorie": "services-en-ligne"
+    },
+    {
+      "id": "decathlon",
+      "nom": "Decathlon",
+      "domaines": [
+        "decathlon.fr"
+      ],
+      "siteOfficiel": "https://www.decathlon.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Decathlon_(entreprise)",
+      "categorie": "sport"
+    },
+    {
+      "id": "go-sport",
+      "nom": "Go Sport",
+      "ambigue": true,
+      "domaines": [],
+      "venduePar": "intersport",
+      "siteOfficiel": "https://www.intersport.fr/go-sport/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.fashionnetwork.com/news/L-enseigne-go-sport-est-reprise-par-intersport-france,1511390.html",
+      "categorie": "sport"
+    },
+    {
+      "id": "intersport",
+      "nom": "Intersport",
+      "domaines": [
+        "intersport.fr",
+        "intersport.com"
+      ],
+      "siteOfficiel": "https://www.intersport.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Intersport",
+      "categorie": "sport"
+    },
+    {
+      "id": "le-coq-sportif",
+      "nom": "Le Coq Sportif",
+      "alias": [
+        "Coq Sportif"
+      ],
+      "domaines": [
+        "lecoqsportif.com"
+      ],
+      "siteOfficiel": "https://www.lecoqsportif.com/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Le_Coq_sportif",
+      "categorie": "sport"
+    },
+    {
+      "id": "salomon",
+      "nom": "Salomon",
+      "ambigue": true,
+      "domaines": [
+        "salomon.com"
+      ],
+      "siteOfficiel": "https://www.salomon.com/fr-fr",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Salomon_(entreprise)",
+      "categorie": "sport"
+    },
+    {
+      "id": "sport-2000",
+      "nom": "Sport 2000",
+      "domaines": [
+        "sport2000.fr"
+      ],
+      "siteOfficiel": "https://www.sport2000.fr/",
+      "verifieLe": "2026-12-07",
+      "source": "https://fr.wikipedia.org/wiki/Sport_2000",
+      "categorie": "sport"
+    },
+    {
+      "id": "sncf",
+      "nom": "SNCF",
+      "nomAvecDe": "de la SNCF",
+      "alias": [
+        "SNCF Connect",
+        "SNCF Voyageurs",
+        "TGV INOUI",
+        "Transilien"
+      ],
+      "domaines": [
+        "sncf-connect.com",
+        "sncf.com",
+        "sncf.fr",
+        "groupe-sncf.com",
+        "sncf-voyageurs.com",
+        "sncf-reseau.com",
+        "voyages-sncf.com",
+        "gares-sncf.com",
+        "transilien.com",
+        "formulaire-transilien.com"
+      ],
+      "extensions": [
+        "sncf"
+      ],
+      "siteOfficiel": "https://www.sncf-connect.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/SNCF_Connect",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "ouigo",
+      "nom": "Ouigo",
+      "domaines": [
+        "ouigo.com"
+      ],
+      "venduePar": "sncf",
+      "siteOfficiel": "https://www.ouigo.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Ouigo",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "eurostar",
+      "nom": "Eurostar",
+      "ambigue": true,
+      "domaines": [
+        "eurostar.com"
+      ],
+      "siteOfficiel": "https://www.eurostar.com/fr-fr",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Eurostar",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "trainline",
+      "nom": "Trainline",
+      "domaines": [
+        "thetrainline.com",
+        "trainline.com",
+        "trainline.fr",
+        "thetrainline.fr",
+        "trainlinegroup.com"
+      ],
+      "siteOfficiel": "https://www.thetrainline.com/fr",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Trainline",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "ratp",
+      "nom": "RATP",
+      "nomAvecDe": "de la RATP",
+      "domaines": [
+        "ratp.fr",
+        "ratpgroup.com",
+        "ratpdev.com",
+        "ratplaligne.fr"
+      ],
+      "siteOfficiel": "https://www.ratp.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/R%C3%A9gie_autonome_des_transports_parisiens",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "ile-de-france-mobilites",
+      "nom": "Île-de-France Mobilités",
+      "alias": [
+        "Navigo",
+        "Pass Navigo",
+        "Passe Navigo"
+      ],
+      "fauxAmis": [
+        "navigon"
+      ],
+      "domaines": [
+        "iledefrance-mobilites.fr",
+        "navigo.fr",
+        "idf-mobilites.fr"
+      ],
+      "siteOfficiel": "https://www.iledefrance-mobilites.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/%C3%8Ele-de-France_Mobilit%C3%A9s",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "flixbus",
+      "nom": "FlixBus",
+      "domaines": [
+        "flixbus.fr",
+        "flixbus.com",
+        "flixbus.be",
+        "flixbus.ch",
+        "flixbus.ca",
+        "flixbus.co.uk",
+        "flixbus.de",
+        "flixbus.es",
+        "flixbus.it",
+        "flixbus.nl",
+        "flixbus.pt"
+      ],
+      "siteOfficiel": "https://www.flixbus.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/FlixBus",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "blablacar",
+      "nom": "BlaBlaCar",
+      "domaines": [
+        "blablacar.fr",
+        "blablacar.com",
+        "blablacar.be",
+        "blablacar.co.uk",
+        "blablacar.de",
+        "blablacar.es",
+        "blablacar.it",
+        "blablacar.nl",
+        "blablacar.pt",
+        "blablacardaily.com"
+      ],
+      "siteOfficiel": "https://www.blablacar.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/BlaBlaCar",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "air-france",
+      "nom": "Air France",
+      "alias": [
+        "Flying Blue"
+      ],
+      "fauxAmis": [
+        "hairfrance",
+        "pairfrance",
+        "lairfrance",
+        "fairfrance"
+      ],
+      "domaines": [
+        "airfrance.fr",
+        "airfrance.com",
+        "airfrance.be",
+        "airfrance.ch",
+        "airfrance.lu",
+        "airfrance.ca",
+        "airfrance.us",
+        "airfrance.co.uk",
+        "airfrance.de",
+        "airfrance.es",
+        "airfrance.it",
+        "airfrance.nl",
+        "airfrance.pt",
+        "airfrance.ma",
+        "airfrance.dz",
+        "airfrance.tn",
+        "airfrance.sn",
+        "airfrance.gp",
+        "airfrance.mq",
+        "airfrance.re",
+        "airfrance.gf",
+        "airfrance.nc",
+        "airfrance.pf",
+        "airfranceklm.com",
+        "flyingblue.com",
+        "flyingblue.fr"
+      ],
+      "siteOfficiel": "https://www.airfrance.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Air_France",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "transavia",
+      "nom": "Transavia",
+      "fauxAmis": [
+        "transaviation"
+      ],
+      "domaines": [
+        "transavia.com",
+        "transavia.fr",
+        "transavia-mobility.com"
+      ],
+      "siteOfficiel": "https://www.transavia.com/accueil/fr-fr",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Transavia_France",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "easyjet",
+      "nom": "easyJet",
+      "domaines": [
+        "easyjet.com"
+      ],
+      "siteOfficiel": "https://www.easyjet.com/fr",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/EasyJet",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "ryanair",
+      "nom": "Ryanair",
+      "domaines": [
+        "ryanair.com"
+      ],
+      "siteOfficiel": "https://www.ryanair.com/fr/fr",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Ryanair",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "volotea",
+      "nom": "Volotea",
+      "domaines": [
+        "volotea.com"
+      ],
+      "siteOfficiel": "https://www.volotea.com/fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Volotea",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "vueling",
+      "nom": "Vueling",
+      "domaines": [
+        "vueling.com",
+        "vuelingclub.com"
+      ],
+      "siteOfficiel": "https://www.vueling.com/fr",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Vueling_Airlines",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "booking",
+      "nom": "Booking.com",
+      "aliasAmbigus": [
+        "Booking"
+      ],
+      "domaines": [
+        "booking.com"
+      ],
+      "siteOfficiel": "https://www.booking.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Booking.com",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "airbnb",
+      "nom": "Airbnb",
+      "domaines": [
+        "airbnb.fr",
+        "airbnb.com",
+        "airbnb.be",
+        "airbnb.ch",
+        "airbnb.lu",
+        "airbnb.ca",
+        "airbnb.co.uk",
+        "airbnb.ie",
+        "airbnb.de",
+        "airbnb.at",
+        "airbnb.es",
+        "airbnb.it",
+        "airbnb.pt",
+        "airbnb.nl",
+        "airbnb.gr",
+        "airbnb.mx",
+        "airbnb.com.br",
+        "airbnb.jp"
+      ],
+      "siteOfficiel": "https://www.airbnb.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Airbnb",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "abritel",
+      "nom": "Abritel",
+      "alias": [
+        "Vrbo"
+      ],
+      "domaines": [
+        "abritel.fr",
+        "vrbo.com"
+      ],
+      "siteOfficiel": "https://www.abritel.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://www.wikidata.org/wiki/Q138008880",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "expedia",
+      "nom": "Expedia",
+      "domaines": [
+        "expedia.fr",
+        "expedia.com",
+        "expediagroup.com",
+        "expediapartnercentral.com"
+      ],
+      "siteOfficiel": "https://www.expedia.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Expedia",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "tripadvisor",
+      "nom": "Tripadvisor",
+      "domaines": [
+        "tripadvisor.fr",
+        "tripadvisor.com",
+        "tripadvisor.co.uk",
+        "tripadvisor.it",
+        "tripadvisor.ca",
+        "tripadvisorsupport.com",
+        "tripadvisor.mediaroom.com"
+      ],
+      "siteOfficiel": "https://www.tripadvisor.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Tripadvisor",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "club-med",
+      "nom": "Club Med",
+      "nomAvecDe": "du Club Med",
+      "alias": [
+        "Club Méditerranée"
+      ],
+      "fauxAmis": [
+        "clubmedical",
+        "clubmedecin",
+        "clubmedia",
+        "clubmeditation"
+      ],
+      "domaines": [
+        "clubmed.fr",
+        "clubmed.com",
+        "clubmed.be",
+        "clubmed.ch",
+        "clubmed.ca",
+        "clubmed.us",
+        "clubmed.co.uk",
+        "clubmed.de",
+        "clubmed.es",
+        "clubmed.it",
+        "clubmed.nl",
+        "clubmed.pt",
+        "clubmedjobs.com",
+        "clubmedlive.fr",
+        "clubmeddevelopment.com",
+        "amisfondationclubmed.com"
+      ],
+      "extensions": [
+        "clubmed"
+      ],
+      "siteOfficiel": "https://www.clubmed.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Club_Med",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "pierre-et-vacances",
+      "nom": "Pierre & Vacances",
+      "alias": [
+        "Pierre et Vacances"
+      ],
+      "ambigue": true,
+      "domaines": [
+        "pierreetvacances.com",
+        "groupepvcp.com"
+      ],
+      "siteOfficiel": "https://www.pierreetvacances.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Groupe_Pierre_%26_Vacances-Center_Parcs",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "center-parcs",
+      "nom": "Center Parcs",
+      "domaines": [
+        "centerparcs.fr",
+        "centerparcs.com",
+        "centerparcs.eu",
+        "centerparcs.ch",
+        "centerparcs.nl",
+        "centerparcs-immobilier.be",
+        "workatcenterparcs.com"
+      ],
+      "siteOfficiel": "https://www.centerparcs.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Center_Parcs",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "sanef",
+      "nom": "Sanef",
+      "domaines": [
+        "sanef.com",
+        "sanef-telecoms.com"
+      ],
+      "siteOfficiel": "https://www.sanef.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_autoroutes_du_Nord_et_de_l%27Est_de_la_France",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "bip-and-go",
+      "nom": "Bip&Go",
+      "alias": [
+        "Bip and Go"
+      ],
+      "domaines": [
+        "bipandgo.com"
+      ],
+      "venduePar": "sanef",
+      "siteOfficiel": "https://www.bipandgo.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Bip%26Go",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "vinci-autoroutes",
+      "nom": "Vinci Autoroutes",
+      "alias": [
+        "Vinci Autoroute"
+      ],
+      "aliasAmbigus": [
+        "Vinci"
+      ],
+      "domaines": [
+        "vinci-autoroutes.com"
+      ],
+      "siteOfficiel": "https://www.vinci-autoroutes.com/fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Vinci_Autoroutes",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "ulys",
+      "nom": "Ulys",
+      "ambigue": true,
+      "domaines": [
+        "ulys.com"
+      ],
+      "venduePar": "vinci-autoroutes",
+      "siteOfficiel": "https://ulys.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://www.vinci-autoroutes.com/fr/",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "aprr",
+      "nom": "APRR",
+      "domaines": [
+        "aprr.fr",
+        "aprr.com"
+      ],
+      "siteOfficiel": "https://voyage.aprr.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Autoroutes_Paris-Rhin-Rh%C3%B4ne",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "fulli",
+      "nom": "Fulli",
+      "domaines": [
+        "fulli.com"
+      ],
+      "venduePar": "aprr",
+      "siteOfficiel": "https://www.fulli.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Autoroutes_Paris-Rhin-Rh%C3%B4ne",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "atmb",
+      "nom": "ATMB",
+      "domaines": [
+        "atmb.com"
+      ],
+      "siteOfficiel": "https://www.atmb.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Autoroutes_et_tunnel_du_Mont-Blanc",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "europcar",
+      "nom": "Europcar",
+      "ambigue": true,
+      "domaines": [
+        "europcar.fr",
+        "europcar.com",
+        "europcar-mobility-group.com",
+        "europcar.be",
+        "europcar.ch",
+        "europcar.de",
+        "europcar.es",
+        "europcar.it",
+        "europcar.pt",
+        "europcar.co.uk"
+      ],
+      "siteOfficiel": "https://www.europcar.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Europcar_Mobility_Group",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "hertz",
+      "nom": "Hertz",
+      "nomAvecDe": "de Hertz",
+      "ambigue": true,
+      "fauxAmis": [
+        "megahertz",
+        "gigahertz",
+        "kilohertz",
+        "terahertz"
+      ],
+      "domaines": [
+        "hertz.fr",
+        "hertz.com",
+        "hertz.be",
+        "hertz.ch",
+        "hertz.de",
+        "hertz.es",
+        "hertz.it",
+        "hertz.pt",
+        "hertz.nl",
+        "hertz.co.uk",
+        "hertz247.fr"
+      ],
+      "siteOfficiel": "https://www.hertz.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Hertz_(entreprise)",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "sixt",
+      "nom": "Sixt",
+      "ambigue": true,
+      "domaines": [
+        "sixt.fr",
+        "sixt.com",
+        "sixt.de",
+        "sixt.es",
+        "sixt.it",
+        "sixt.co.uk",
+        "sixt.jobs"
+      ],
+      "siteOfficiel": "https://www.sixt.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Sixt_(entreprise)",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "getaround",
+      "nom": "Getaround",
+      "domaines": [
+        "getaround.com"
+      ],
+      "siteOfficiel": "https://fr.getaround.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Getaround",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "free2move",
+      "nom": "Free2Move",
+      "domaines": [
+        "free2move.com",
+        "free2move.rent"
+      ],
+      "siteOfficiel": "https://www.free2move.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Free2Move",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "accor",
+      "nom": "Accor",
+      "alias": [
+        "ALL Accor",
+        "AccorHotels",
+        "Accor Hotels"
+      ],
+      "ambigue": true,
+      "domaines": [
+        "accor.com",
+        "accorhotels.com",
+        "accor-giftcards.com"
+      ],
+      "siteOfficiel": "https://all.accor.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Accor",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "ibis",
+      "nom": "ibis",
+      "alias": [
+        "ibis Styles",
+        "ibis budget"
+      ],
+      "ambigue": true,
+      "domaines": [
+        "ibis.com"
+      ],
+      "venduePar": "accor",
+      "siteOfficiel": "https://ibis.accor.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://www.wikidata.org/wiki/Q920166",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "novotel",
+      "nom": "Novotel",
+      "ambigue": true,
+      "domaines": [
+        "novotel.com"
+      ],
+      "venduePar": "accor",
+      "siteOfficiel": "https://novotel.accor.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Novotel",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "sofitel",
+      "nom": "Sofitel",
+      "ambigue": true,
+      "domaines": [
+        "sofitel.com"
+      ],
+      "venduePar": "accor",
+      "siteOfficiel": "https://sofitel.accor.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Sofitel",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "hotelf1",
+      "nom": "hotelF1",
+      "alias": [
+        "Hôtel F1"
+      ],
+      "ambigue": true,
+      "domaines": [],
+      "venduePar": "accor",
+      "siteOfficiel": "https://hotelf1.accor.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/HotelF1",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "bb-hotels",
+      "nom": "B&B Hotels",
+      "alias": [
+        "B&B Hôtels",
+        "Hotel B&B",
+        "B and B Hotels"
+      ],
+      "ambigue": true,
+      "domaines": [
+        "hotel-bb.com",
+        "hotelbb.com",
+        "bbhotels-group.com"
+      ],
+      "siteOfficiel": "https://www.hotel-bb.com/fr",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/B%26B_Hotels",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "louvre-hotels",
+      "nom": "Louvre Hotels Group",
+      "alias": [
+        "Louvre Hotels",
+        "Louvre Hôtels"
+      ],
+      "ambigue": true,
+      "domaines": [
+        "louvrehotels.com"
+      ],
+      "siteOfficiel": "https://www.louvrehotels.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Louvre_Hotels_Group",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "kyriad",
+      "nom": "Kyriad",
+      "ambigue": true,
+      "domaines": [
+        "kyriad.com"
+      ],
+      "venduePar": "louvre-hotels",
+      "siteOfficiel": "https://www.kyriad.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/H%C3%B4tel_Kyriad",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "best-western",
+      "nom": "Best Western",
+      "ambigue": true,
+      "domaines": [
+        "bestwestern.fr",
+        "bestwestern.com"
+      ],
+      "siteOfficiel": "https://www.bestwestern.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Best_Western",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "hotels-com",
+      "nom": "Hotels.com",
+      "nomAvecDe": "de Hotels.com",
+      "ambigue": true,
+      "domaines": [
+        "hotels.com"
+      ],
+      "siteOfficiel": "https://fr.hotels.com/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Hotels.com",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "trivago",
+      "nom": "Trivago",
+      "domaines": [
+        "trivago.fr",
+        "trivago.com",
+        "trivago.be",
+        "trivago.ch",
+        "trivago.de",
+        "trivago.es",
+        "trivago.it",
+        "trivago.pt",
+        "trivago.nl",
+        "trivago.co.uk",
+        "trivago.ca"
+      ],
+      "siteOfficiel": "https://www.trivago.fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Trivago",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "uber",
+      "nom": "Uber",
+      "ambigue": true,
+      "domaines": [
+        "uber.com"
+      ],
+      "siteOfficiel": "https://www.uber.com/fr/fr/",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Uber",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "uber-eats",
+      "nom": "Uber Eats",
+      "domaines": [
+        "ubereats.com"
+      ],
+      "venduePar": "uber",
+      "siteOfficiel": "https://www.ubereats.com/fr",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Uber_Eats",
+      "categorie": "voyages-transports"
+    },
+    {
+      "id": "heetch",
+      "nom": "Heetch",
+      "nomAvecDe": "de Heetch",
+      "domaines": [
+        "heetch.com"
+      ],
+      "siteOfficiel": "https://www.heetch.com/fr",
+      "verifieLe": "2026-12-08",
+      "source": "https://fr.wikipedia.org/wiki/Heetch",
+      "categorie": "voyages-transports"
+    }
+  ],
+  "sitesConnus": [
+    "google.com",
+    "google.fr",
+    "bing.com",
+    "duckduckgo.com",
+    "qwant.com",
+    "ecosia.org",
+    "yahoo.com",
+    "facebook.com",
+    "instagram.com",
+    "youtube.com",
+    "tiktok.com",
+    "x.com",
+    "twitter.com",
+    "linkedin.com",
+    "pinterest.com",
+    "pinterest.fr",
+    "whatsapp.com",
+    "snapchat.com",
+    "wikipedia.org",
+    "microsoft.com",
+    "live.com",
+    "outlook.com",
+    "apple.com",
+    "icloud.com",
+    "lemonde.fr",
+    "lefigaro.fr",
+    "liberation.fr",
+    "ouest-france.fr",
+    "leparisien.fr",
+    "20minutes.fr",
+    "lequipe.fr",
+    "franceinfo.fr",
+    "francetvinfo.fr",
+    "france.tv",
+    "radiofrance.fr",
+    "tf1.fr",
+    "bfmtv.com",
+    "quechoisir.org",
+    "60millions-mag.com",
+    "ebay.fr",
+    "ebay.com",
+    "zalando.fr",
+    "aliexpress.com",
+    "temu.com",
+    "shein.com",
+    "fnacdarty.com",
+    "mousquetaires.com",
+    "casino.fr",
+    "groupe-casino.fr",
+    "plesio.fr",
+    "mediateur-engie.com",
+    "teamtotalenergies.com",
+    "franceobjetstrouves.fr",
+    "accorarena.com",
+    "infogreffe.fr",
+    "monidenum.fr"
+  ]
+}

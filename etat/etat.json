@@ -1,0 +1,1727 @@
+{
+  "format": 1,
+  "dernierControle": "2026-12-08",
+  "bilan": {
+    "adresses": 674,
+    "presentes": 674,
+    "absentes": 0,
+    "sansReponse": 0,
+    "dates": 571
+  },
+  "domaines": {
+    "20minutes.fr": {
+      "cree": "2001-07-11"
+    },
+    "60millions-mag.com": {
+      "cree": "2001-07-11"
+    },
+    "abeille-assurances.fr": {
+      "cree": "2006-02-13"
+    },
+    "aboutamazon.co.uk": {
+      "cree": "2018-03-12"
+    },
+    "aboutamazon.com": {
+      "cree": "2005-02-19"
+    },
+    "aboutamazon.fr": {
+      "cree": "2018-03-12"
+    },
+    "abritel.fr": {
+      "cree": "1997-05-22"
+    },
+    "accor-giftcards.com": {
+      "cree": "2020-07-28"
+    },
+    "accor.com": {
+      "cree": "1998-02-23"
+    },
+    "accorarena.com": {
+      "cree": "2015-09-01"
+    },
+    "accorhotels.com": {
+      "cree": "1998-04-30"
+    },
+    "aesio.fr": {
+      "cree": "2015-08-26"
+    },
+    "afflelou.com": {
+      "cree": "1999-09-13"
+    },
+    "ag2rlamondiale.com": {
+      "cree": "2007-02-16"
+    },
+    "ag2rlamondiale.fr": {
+      "cree": "2007-02-27"
+    },
+    "agirc-arrco.fr": {
+      "cree": "2002-07-24"
+    },
+    "aigle.com": {
+      "cree": "1996-09-28"
+    },
+    "airbnb.ca": {
+      "cree": "2009-07-10"
+    },
+    "airbnb.co.uk": {
+      "cree": "2009-04-10"
+    },
+    "airbnb.com": {
+      "cree": "2008-08-05"
+    },
+    "airbnb.com.br": {
+      "cree": "2010-06-17"
+    },
+    "airbnb.fr": {
+      "cree": "2009-11-10"
+    },
+    "airbnb.nl": {
+      "cree": "2009-07-10"
+    },
+    "airfrance.ca": {
+      "cree": "2000-11-02"
+    },
+    "airfrance.co.uk": {
+      "cree": "1998-03-25"
+    },
+    "airfrance.com": {
+      "cree": "1994-12-01"
+    },
+    "airfrance.fr": {
+      "cree": "1995-05-22"
+    },
+    "airfrance.gf": {
+      "cree": "2010-11-17"
+    },
+    "airfrance.mq": {
+      "cree": "2010-11-17"
+    },
+    "airfrance.nl": {
+      "cree": "1998-06-09"
+    },
+    "airfrance.re": {
+      "cree": "2001-10-18"
+    },
+    "airfranceklm.com": {
+      "cree": "2003-09-18"
+    },
+    "aliexpress.com": {
+      "cree": "2006-04-16"
+    },
+    "alinea.com": {
+      "cree": "2002-04-13"
+    },
+    "allianz.com": {
+      "cree": "1997-05-21"
+    },
+    "allianz.fr": {
+      "cree": "2005-04-15"
+    },
+    "amazon.ca": {
+      "cree": "2000-09-19"
+    },
+    "amazon.co.uk": {
+      "cree": "1994-12-05"
+    },
+    "amazon.com": {
+      "cree": "1994-11-01"
+    },
+    "amazon.com.br": {
+      "cree": "1995-09-27"
+    },
+    "amazon.fr": {
+      "cree": "2008-04-16"
+    },
+    "amazon.in": {
+      "cree": "2005-02-11"
+    },
+    "amazon.jobs": {
+      "cree": "2005-09-15"
+    },
+    "amazon.nl": {
+      "cree": "1998-04-14"
+    },
+    "amazon.sg": {
+      "cree": "2005-01-03"
+    },
+    "ameli.fr": {
+      "cree": "2002-08-21"
+    },
+    "amendes.gouv.fr": {
+      "cree": "2003-10-12"
+    },
+    "americanexpress.com": {
+      "cree": "1995-06-04"
+    },
+    "americanexpress.fr": {
+      "cree": "2006-05-02"
+    },
+    "amf-france.org": {
+      "cree": "2000-10-12"
+    },
+    "amisfondationclubmed.com": {
+      "cree": "2015-05-21"
+    },
+    "antai.gouv.fr": {
+      "cree": "2012-09-25"
+    },
+    "ants.gouv.fr": {
+      "cree": "2010-03-23"
+    },
+    "apple.com": {
+      "cree": "1987-02-19"
+    },
+    "april-international.com": {
+      "cree": "2002-04-18"
+    },
+    "april-moto.com": {
+      "cree": "2010-08-02"
+    },
+    "april-on.fr": {
+      "cree": "2016-06-10"
+    },
+    "april.com": {
+      "cree": "1997-03-16"
+    },
+    "april.fr": {
+      "cree": "2006-12-21"
+    },
+    "aprilmarine.fr": {
+      "cree": "2008-04-11"
+    },
+    "aprr.com": {
+      "cree": "1998-11-16"
+    },
+    "aprr.fr": {
+      "cree": "2004-10-20"
+    },
+    "arcep.fr": {
+      "cree": "2004-05-24"
+    },
+    "arcom.fr": {
+      "cree": "2009-02-11"
+    },
+    "armorlux.com": {
+      "cree": "1997-09-22"
+    },
+    "assemblee-nationale.fr": {
+      "cree": "1998-07-22"
+    },
+    "assurance-maladie.fr": {
+      "cree": "2002-12-23"
+    },
+    "atmb.com": {
+      "cree": "2004-05-12"
+    },
+    "auchan-recrute.fr": {
+      "cree": "2017-01-30"
+    },
+    "auchan-retail.com": {
+      "cree": "2015-10-27"
+    },
+    "auchan.fr": {
+      "cree": "1997-02-10"
+    },
+    "axa.com": {
+      "cree": "1995-10-24"
+    },
+    "axa.fr": {
+      "cree": "1996-05-19"
+    },
+    "backmarket.com": {
+      "cree": "2002-05-10"
+    },
+    "backmarket.fr": {
+      "cree": "2014-09-12"
+    },
+    "banque-france.fr": {
+      "cree": "1994-12-31"
+    },
+    "banquepopulaire.fr": {
+      "cree": "2002-12-03"
+    },
+    "bbhotels-group.com": {
+      "cree": "2023-01-12"
+    },
+    "besson-chaussures.com": {
+      "cree": "2000-06-21"
+    },
+    "besson-shoes.com": {
+      "cree": "2021-05-25"
+    },
+    "bestwestern.com": {
+      "cree": "1994-11-01"
+    },
+    "bestwestern.fr": {
+      "cree": "1998-05-06"
+    },
+    "bfmtv.com": {
+      "cree": "2004-11-15"
+    },
+    "bing.com": {
+      "cree": "1996-01-29"
+    },
+    "biocoop.fr": {
+      "cree": "1999-05-20"
+    },
+    "bipandgo.com": {
+      "cree": "2011-11-24"
+    },
+    "blablacar.co.uk": {
+      "cree": "2010-09-16"
+    },
+    "blablacar.com": {
+      "cree": "2010-08-31"
+    },
+    "blablacar.fr": {
+      "cree": "2010-09-16"
+    },
+    "blablacar.nl": {
+      "cree": "2011-05-16"
+    },
+    "blablacardaily.com": {
+      "cree": "2021-01-25"
+    },
+    "blancheporte.fr": {
+      "cree": "2005-03-23"
+    },
+    "bnf.fr": {
+      "cree": "1994-12-31"
+    },
+    "bnpparibas.com": {
+      "cree": "1999-09-02"
+    },
+    "bnpparibas.fr": {
+      "cree": "2000-09-25"
+    },
+    "bocage.fr": {
+      "cree": "2004-03-24"
+    },
+    "bonobojeans.com": {
+      "cree": "2008-11-21"
+    },
+    "bonoboplanet.com": {
+      "cree": "2006-09-01"
+    },
+    "booking.com": {
+      "cree": "1998-04-17"
+    },
+    "botanic.com": {
+      "cree": "1997-02-05"
+    },
+    "boulanger.com": {
+      "cree": "1996-05-30"
+    },
+    "boursobank.com": {
+      "cree": "2005-11-23"
+    },
+    "boursorama.com": {
+      "cree": "1998-03-01"
+    },
+    "bouyguestelecom-entreprises.fr": {
+      "cree": "1999-09-01"
+    },
+    "bouyguestelecom-pro.fr": {
+      "cree": "2004-06-02"
+    },
+    "bouyguestelecom.fr": {
+      "cree": "1996-10-20"
+    },
+    "bred.fr": {
+      "cree": "1995-09-28"
+    },
+    "bricodepot.fr": {
+      "cree": "2000-05-09"
+    },
+    "bricomarche.com": {
+      "cree": "1997-04-18"
+    },
+    "but.fr": {
+      "cree": "1996-11-11"
+    },
+    "butagaz.fr": {
+      "cree": "1996-12-01"
+    },
+    "cache-cache.fr": {
+      "cree": "1998-08-23"
+    },
+    "cada.fr": {
+      "cree": "2000-04-10"
+    },
+    "caf.fr": {
+      "cree": "1998-04-02"
+    },
+    "caisse-epargne.fr": {
+      "cree": "2009-01-16"
+    },
+    "caissedesdepots.fr": {
+      "cree": "1996-04-01"
+    },
+    "camaieu.fr": {
+      "cree": "1996-07-28"
+    },
+    "camif.fr": {
+      "cree": "1996-01-11"
+    },
+    "canada.ca": {
+      "cree": "2002-11-25"
+    },
+    "canalplus-caledonie.com": {
+      "cree": "2010-01-28"
+    },
+    "canalplus-caraibes.com": {
+      "cree": "2010-03-01"
+    },
+    "canalplus.com": {
+      "cree": "2006-05-20"
+    },
+    "canalplusgroup.com": {
+      "cree": "2001-03-21"
+    },
+    "carrefour.com": {
+      "cree": "1995-10-25"
+    },
+    "carrefour.fr": {
+      "cree": "2005-06-23"
+    },
+    "casino.fr": {
+      "cree": "1996-05-28"
+    },
+    "castorama.fr": {
+      "cree": "1996-10-06"
+    },
+    "cbp.gov": {
+      "cree": "2003-04-02"
+    },
+    "ccf.fr": {
+      "cree": "1995-10-29"
+    },
+    "ccomptes.fr": {
+      "cree": "1998-10-26"
+    },
+    "cdiscount.com": {
+      "cree": "1998-10-17"
+    },
+    "celio.com": {
+      "cree": "1999-01-08"
+    },
+    "centerparcs.com": {
+      "cree": "1996-03-06"
+    },
+    "centerparcs.fr": {
+      "cree": "2007-05-03"
+    },
+    "centerparcs.nl": {
+      "cree": "1998-07-29"
+    },
+    "centrakor.com": {
+      "cree": "1999-02-11"
+    },
+    "cetelem.fr": {
+      "cree": "1995-09-28"
+    },
+    "chanel.com": {
+      "cree": "1996-08-12"
+    },
+    "chaussea.com": {
+      "cree": "2002-07-03"
+    },
+    "chronopost.fr": {
+      "cree": "1996-10-03"
+    },
+    "cic.fr": {
+      "cree": "1999-05-27"
+    },
+    "clubauto-maif.com": {
+      "cree": "2017-04-11"
+    },
+    "clubmed.ca": {
+      "cree": "2000-12-04"
+    },
+    "clubmed.co.uk": {
+      "cree": "1997-04-14"
+    },
+    "clubmed.com": {
+      "cree": "1994-10-31"
+    },
+    "clubmed.fr": {
+      "cree": "1997-08-04"
+    },
+    "clubmed.nl": {
+      "cree": "2000-01-11"
+    },
+    "clubmeddevelopment.com": {
+      "cree": "2015-02-17"
+    },
+    "clubmedjobs.com": {
+      "cree": "1999-10-05"
+    },
+    "clubmedlive.fr": {
+      "cree": "2023-05-03"
+    },
+    "cmb.fr": {
+      "cree": "1995-09-03"
+    },
+    "cmso.com": {
+      "cree": "1998-05-13"
+    },
+    "cned.fr": {
+      "cree": "1996-03-17"
+    },
+    "cnil.fr": {
+      "cree": "1997-10-28"
+    },
+    "cnp.fr": {
+      "cree": "1996-01-14"
+    },
+    "cofidis-business-solutions.fr": {
+      "cree": "2022-10-04"
+    },
+    "cofidis-recrute.fr": {
+      "cree": "2018-08-02"
+    },
+    "cofidis.fr": {
+      "cree": "2006-09-20"
+    },
+    "colisprive-store.com": {
+      "cree": "2020-11-05"
+    },
+    "colisprive.com": {
+      "cree": "2012-02-08"
+    },
+    "colisprive.fr": {
+      "cree": "2012-02-08"
+    },
+    "colissimo.fr": {
+      "cree": "2002-01-03"
+    },
+    "conforama.fr": {
+      "cree": "1997-02-26"
+    },
+    "conseil-constitutionnel.fr": {
+      "cree": "1997-02-12"
+    },
+    "conseil-etat.fr": {
+      "cree": "1998-06-25"
+    },
+    "coriolis.com": {
+      "cree": "2004-09-10"
+    },
+    "courdecassation.fr": {
+      "cree": "1998-06-09"
+    },
+    "coursesu.com": {
+      "cree": "2007-09-06"
+    },
+    "credit-agricole.com": {
+      "cree": "1999-12-31"
+    },
+    "credit-agricole.fr": {
+      "cree": "1995-07-06"
+    },
+    "credit-agricole.pl": {
+      "cree": "2002-04-19"
+    },
+    "credit-cooperatif.coop": {
+      "cree": "2002-02-05"
+    },
+    "creditmutuel.com": {
+      "cree": "1995-10-28"
+    },
+    "creditmutuel.fr": {
+      "cree": "1995-08-09"
+    },
+    "cultura.com": {
+      "cree": "1996-11-22"
+    },
+    "cyrillus.fr": {
+      "cree": "1996-09-24"
+    },
+    "damart.fr": {
+      "cree": "2004-02-19"
+    },
+    "darty.com": {
+      "cree": "1997-03-27"
+    },
+    "decathlon.fr": {
+      "cree": "1995-06-29"
+    },
+    "deezer-investors.com": {
+      "cree": "2022-05-20"
+    },
+    "deezer.com": {
+      "cree": "2004-01-29"
+    },
+    "defenseurdesdroits.fr": {
+      "cree": "2009-09-15"
+    },
+    "demarches-simplifiees.fr": {
+      "cree": "2018-01-30"
+    },
+    "dhl.com": {
+      "cree": "1989-05-25"
+    },
+    "dhs.gov": {
+      "cree": "2002-07-01"
+    },
+    "dior.com": {
+      "cree": "1995-10-06"
+    },
+    "direct-assurance.fr": {
+      "cree": "1997-11-26"
+    },
+    "disney.co.uk": {
+      "cree": "1996-02-23"
+    },
+    "disney.com": {
+      "cree": "1990-03-21"
+    },
+    "disney.fr": {
+      "cree": "1996-11-19"
+    },
+    "disney.nl": {
+      "cree": "1997-03-14"
+    },
+    "disneycareers.com": {
+      "cree": "1997-05-22"
+    },
+    "disneylandparis.com": {
+      "cree": "1995-12-09"
+    },
+    "disneylandparis.fr": {
+      "cree": "2008-10-29"
+    },
+    "disneylandparisandyou.com": {
+      "cree": "2016-05-19"
+    },
+    "disneyplus.com": {
+      "cree": "2000-03-23"
+    },
+    "disneystore.com": {
+      "cree": "1995-11-24"
+    },
+    "disneystore.fr": {
+      "cree": "2005-05-25"
+    },
+    "disneytermsofuse.com": {
+      "cree": "2012-07-31"
+    },
+    "dpd.com": {
+      "cree": "1991-03-20"
+    },
+    "dpd.fr": {
+      "cree": "2008-06-18"
+    },
+    "duckduckgo.com": {
+      "cree": "2007-11-11"
+    },
+    "e.leclerc": {
+      "cree": "2015-12-14"
+    },
+    "easyjet.com": {
+      "cree": "1997-03-25"
+    },
+    "ebay.com": {
+      "cree": "1995-08-04"
+    },
+    "ebay.fr": {
+      "cree": "2008-05-06"
+    },
+    "ecosia.org": {
+      "cree": "2009-10-04"
+    },
+    "edf.com": {
+      "cree": "1998-09-25"
+    },
+    "edf.fr": {
+      "cree": "1994-12-31"
+    },
+    "ekwateur.fr": {
+      "cree": "2015-10-16"
+    },
+    "electrodepot.fr": {
+      "cree": "2004-05-25"
+    },
+    "elysee.fr": {
+      "cree": "1997-06-10"
+    },
+    "enedis.fr": {
+      "cree": "2007-03-16"
+    },
+    "engie.com": {
+      "cree": "2003-09-30"
+    },
+    "engie.fr": {
+      "cree": "2015-02-23"
+    },
+    "eram.fr": {
+      "cree": "1997-06-15"
+    },
+    "etam-groupe.com": {
+      "cree": "1999-02-23"
+    },
+    "etam.com": {
+      "cree": "1998-12-17"
+    },
+    "europcar-mobility-group.com": {
+      "cree": "2018-05-07"
+    },
+    "europcar.co.uk": {
+      "cree": "1996-11-19"
+    },
+    "europcar.com": {
+      "cree": "1997-03-24"
+    },
+    "europcar.fr": {
+      "cree": "1999-12-16"
+    },
+    "eurostar.com": {
+      "cree": "1995-07-10"
+    },
+    "expedia.com": {
+      "cree": "1995-11-25"
+    },
+    "expedia.fr": {
+      "cree": "2004-06-10"
+    },
+    "expediagroup.com": {
+      "cree": "2005-03-18"
+    },
+    "expediapartnercentral.com": {
+      "cree": "2006-11-30"
+    },
+    "facebook.com": {
+      "cree": "1997-03-29"
+    },
+    "fedex.com": {
+      "cree": "1991-02-26"
+    },
+    "flixbus.ca": {
+      "cree": "2015-10-01"
+    },
+    "flixbus.co.uk": {
+      "cree": "2014-08-20"
+    },
+    "flixbus.com": {
+      "cree": "2012-09-05"
+    },
+    "flixbus.fr": {
+      "cree": "2012-11-16"
+    },
+    "flixbus.nl": {
+      "cree": "2012-11-16"
+    },
+    "flyingblue.com": {
+      "cree": "2003-06-26"
+    },
+    "flyingblue.fr": {
+      "cree": "2004-10-08"
+    },
+    "fnac.com": {
+      "cree": "1997-10-29"
+    },
+    "fnacdarty.com": {
+      "cree": "2015-09-30"
+    },
+    "fnacpro.com": {
+      "cree": "2000-08-28"
+    },
+    "fondation-macif.org": {
+      "cree": "1999-07-27"
+    },
+    "formulaire-transilien.com": {
+      "cree": "2023-06-08"
+    },
+    "fortuneo.fr": {
+      "cree": "1999-12-21"
+    },
+    "fr.deezercommunity.com": {
+      "cree": "2017-09-13"
+    },
+    "france.tv": {
+      "cree": "2010-05-01"
+    },
+    "franceconnect.gouv.fr": {
+      "cree": "2014-12-04"
+    },
+    "franceinfo.fr": {
+      "cree": "2000-12-13"
+    },
+    "franceobjetstrouves.fr": {
+      "cree": "2011-08-14"
+    },
+    "francetravail.fr": {
+      "cree": "2015-09-08"
+    },
+    "francetravail.org": {
+      "cree": "2023-06-03"
+    },
+    "francetvinfo.fr": {
+      "cree": "2008-08-25"
+    },
+    "franprix.fr": {
+      "cree": "2000-05-22"
+    },
+    "free.fr": {
+      "cree": "1999-03-15"
+    },
+    "free.re": {
+      "cree": "2014-08-28"
+    },
+    "free2move.com": {
+      "cree": "2005-03-24"
+    },
+    "free2move.rent": {
+      "cree": "2018-12-10"
+    },
+    "freebox.fr": {
+      "cree": "2007-08-30"
+    },
+    "fulli.com": {
+      "cree": "2004-01-17"
+    },
+    "galerieslafayette.com": {
+      "cree": "1997-08-01"
+    },
+    "gammvert.fr": {
+      "cree": "2003-08-07"
+    },
+    "gan.fr": {
+      "cree": "2007-02-20"
+    },
+    "ganassurances.fr": {
+      "cree": "2007-03-15"
+    },
+    "gap-france.fr": {
+      "cree": "2014-04-09"
+    },
+    "gap.com": {
+      "cree": "1993-09-13"
+    },
+    "gares-sncf.com": {
+      "cree": "2014-04-02"
+    },
+    "gemo.fr": {
+      "cree": "2008-02-12"
+    },
+    "generali.com": {
+      "cree": "1995-11-03"
+    },
+    "generali.fr": {
+      "cree": "1996-07-30"
+    },
+    "getaround.com": {
+      "cree": "2003-04-22"
+    },
+    "gifi.fr": {
+      "cree": "2002-01-29"
+    },
+    "gls-group.com": {
+      "cree": "2010-06-06"
+    },
+    "gmf.fr": {
+      "cree": "1996-07-29"
+    },
+    "go.com": {
+      "cree": "1998-01-09"
+    },
+    "google.com": {
+      "cree": "1997-09-15"
+    },
+    "google.fr": {
+      "cree": "2000-07-26"
+    },
+    "grandfrais.com": {
+      "cree": "2000-05-23"
+    },
+    "grdf.fr": {
+      "cree": "2007-11-13"
+    },
+    "group.bnpparibas": {
+      "cree": "2016-03-18"
+    },
+    "groupama.com": {
+      "cree": "1997-04-25"
+    },
+    "groupama.fr": {
+      "cree": "1997-05-28"
+    },
+    "groupe-casino.fr": {
+      "cree": "1996-05-12"
+    },
+    "groupe-ldlc.com": {
+      "cree": "2004-11-19"
+    },
+    "groupe-printemps.com": {
+      "cree": "2019-02-07"
+    },
+    "groupe-sncf.com": {
+      "cree": "2017-06-26"
+    },
+    "groupe.schmidt": {
+      "cree": "2016-01-25"
+    },
+    "groupegalerieslafayette.com": {
+      "cree": "2004-03-26"
+    },
+    "groupepvcp.com": {
+      "cree": "2009-09-09"
+    },
+    "habitat.fr": {
+      "cree": "1996-08-28"
+    },
+    "harmonie-et-moi.fr": {
+      "cree": "2018-04-12"
+    },
+    "harmonie-mutuelle.fr": {
+      "cree": "2005-12-05"
+    },
+    "harmonie-sante.fr": {
+      "cree": "2004-06-29"
+    },
+    "has-sante.fr": {
+      "cree": "2004-12-06"
+    },
+    "hatvp.fr": {
+      "cree": "2013-12-28"
+    },
+    "heetch.com": {
+      "cree": "2013-02-04"
+    },
+    "hellobank.fr": {
+      "cree": "2012-08-28"
+    },
+    "hellobankpro.fr": {
+      "cree": "2020-10-01"
+    },
+    "hermes.com": {
+      "cree": "1997-11-24"
+    },
+    "hertz.co.uk": {
+      "cree": "1995-06-12"
+    },
+    "hertz.com": {
+      "cree": "1996-07-02"
+    },
+    "hertz.fr": {
+      "cree": "1998-12-06"
+    },
+    "hertz.nl": {
+      "cree": "1998-11-13"
+    },
+    "hertz247.fr": {
+      "cree": "2013-02-08"
+    },
+    "histoiredor.com": {
+      "cree": "2001-11-20"
+    },
+    "home-design.schmidt": {
+      "cree": "2016-10-28"
+    },
+    "hotel-bb.com": {
+      "cree": "1998-02-18"
+    },
+    "hotelbb.com": {
+      "cree": "2001-11-01"
+    },
+    "hotels.com": {
+      "cree": "1994-03-30"
+    },
+    "ibis.com": {
+      "cree": "1993-06-11"
+    },
+    "icloud.com": {
+      "cree": "1999-01-15"
+    },
+    "idf-mobilites.fr": {
+      "cree": "2017-04-27"
+    },
+    "ikks.com": {
+      "cree": "1998-04-02"
+    },
+    "iledefrance-mobilites.fr": {
+      "cree": "2017-03-31"
+    },
+    "impots.gouv.fr": {
+      "cree": "2008-12-10"
+    },
+    "info-retraite.fr": {
+      "cree": "2007-01-11"
+    },
+    "infogreffe.fr": {
+      "cree": "1996-02-21"
+    },
+    "inpi.fr": {
+      "cree": "1997-04-07"
+    },
+    "insee.fr": {
+      "cree": "1996-05-06"
+    },
+    "instagram.com": {
+      "cree": "2004-06-04"
+    },
+    "intersport.com": {
+      "cree": "1998-08-19"
+    },
+    "intersport.fr": {
+      "cree": "1995-11-01"
+    },
+    "jacadi.fr": {
+      "cree": "2006-05-24"
+    },
+    "jardiland.com": {
+      "cree": "2000-01-12"
+    },
+    "jennyfer.com": {
+      "cree": "1998-02-10"
+    },
+    "joueclub.fr": {
+      "cree": "1997-09-11"
+    },
+    "jules.com": {
+      "cree": "1994-06-20"
+    },
+    "justice.fr": {
+      "cree": "1997-07-28"
+    },
+    "kiabi.com": {
+      "cree": "1996-08-20"
+    },
+    "kickers.com": {
+      "cree": "1998-04-02"
+    },
+    "king-jouet.com": {
+      "cree": "1998-10-06"
+    },
+    "kookai.fr": {
+      "cree": "1997-07-03"
+    },
+    "krys-group.com": {
+      "cree": "2010-07-13"
+    },
+    "krys.com": {
+      "cree": "1998-08-21"
+    },
+    "kyriad.com": {
+      "cree": "2002-04-10"
+    },
+    "labanquepostale.com": {
+      "cree": "2004-02-17"
+    },
+    "labanquepostale.fr": {
+      "cree": "2006-12-05"
+    },
+    "lacoste.com": {
+      "cree": "1997-07-10"
+    },
+    "lafoirfouille.fr": {
+      "cree": "2000-10-10"
+    },
+    "lagranderecre.fr": {
+      "cree": "1999-12-29"
+    },
+    "lahalle.com": {
+      "cree": "1997-09-22"
+    },
+    "lamutuellegenerale.fr": {
+      "cree": "2008-02-21"
+    },
+    "lancel.com": {
+      "cree": "1998-11-05"
+    },
+    "lapeyre.fr": {
+      "cree": "1995-04-04"
+    },
+    "laposte.fr": {
+      "cree": "1996-05-23"
+    },
+    "laposte.net": {
+      "cree": "1996-06-04"
+    },
+    "lapostegroupe.com": {
+      "cree": "2021-08-23"
+    },
+    "lapostemobile.fr": {
+      "cree": "2010-03-09"
+    },
+    "laredoute.fr": {
+      "cree": "1998-04-05"
+    },
+    "lassuranceretraite.fr": {
+      "cree": "2008-03-20"
+    },
+    "lcl.com": {
+      "cree": "1995-01-05"
+    },
+    "lcl.fr": {
+      "cree": "2006-02-07"
+    },
+    "ldlc.com": {
+      "cree": "1997-02-25"
+    },
+    "ldlc.pro": {
+      "cree": "2011-03-22"
+    },
+    "lebara.fr": {
+      "cree": "2006-07-13"
+    },
+    "leboncoin.fr": {
+      "cree": "2007-01-15"
+    },
+    "lecoqsportif.com": {
+      "cree": "1996-08-18"
+    },
+    "lefigaro.fr": {
+      "cree": "1996-08-13"
+    },
+    "lemonde.fr": {
+      "cree": "2005-08-02"
+    },
+    "leparisien.fr": {
+      "cree": "2009-02-09"
+    },
+    "lequipe.fr": {
+      "cree": "1997-11-02"
+    },
+    "leroymerlin.fr": {
+      "cree": "1996-09-12"
+    },
+    "liberation.fr": {
+      "cree": "2005-08-02"
+    },
+    "linkedin.com": {
+      "cree": "2002-11-02"
+    },
+    "live.com": {
+      "cree": "1994-12-28"
+    },
+    "loccitane.com": {
+      "cree": "1997-04-07"
+    },
+    "longchamp.com": {
+      "cree": "1999-03-24"
+    },
+    "louisvuitton.com": {
+      "cree": "1997-02-18"
+    },
+    "louvrehotels.com": {
+      "cree": "1998-05-18"
+    },
+    "lycamobile.com": {
+      "cree": "2005-04-04"
+    },
+    "lycamobile.fr": {
+      "cree": "2011-01-12"
+    },
+    "ma.cuisinella": {
+      "cree": "2016-10-28"
+    },
+    "maaf.fr": {
+      "cree": "1996-05-19"
+    },
+    "mabanque.bnpparibas": {
+      "cree": "2015-01-19"
+    },
+    "macif.fr": {
+      "cree": "1997-04-22"
+    },
+    "macifavantages.fr": {
+      "cree": "2018-06-14"
+    },
+    "made.com": {
+      "cree": "1995-11-17"
+    },
+    "maif.fr": {
+      "cree": "1997-04-14"
+    },
+    "maifsocialclub.fr": {
+      "cree": "2014-04-17"
+    },
+    "maisonsdumonde.com": {
+      "cree": "2004-07-22"
+    },
+    "maje.com": {
+      "cree": "1996-12-12"
+    },
+    "malakoffhumanis.com": {
+      "cree": "2019-01-11"
+    },
+    "manomano.fr": {
+      "cree": "2015-04-27"
+    },
+    "marionnaud.fr": {
+      "cree": "2000-04-04"
+    },
+    "materiel.net": {
+      "cree": "1999-01-23"
+    },
+    "matmut.fr": {
+      "cree": "1997-06-23"
+    },
+    "maty.com": {
+      "cree": "1996-06-07"
+    },
+    "mediateur-engie.com": {
+      "cree": "2015-07-09"
+    },
+    "mephisto.com": {
+      "cree": "1997-12-12"
+    },
+    "meteofrance.com": {
+      "cree": "1997-11-08"
+    },
+    "mgen.fr": {
+      "cree": "1996-10-06"
+    },
+    "microsoft.com": {
+      "cree": "1991-05-02"
+    },
+    "mma.fr": {
+      "cree": "1999-11-17"
+    },
+    "mobalpa.com": {
+      "cree": "1996-07-20"
+    },
+    "mobalpa.fr": {
+      "cree": "1996-04-22"
+    },
+    "monabanq.com": {
+      "cree": "2006-03-23"
+    },
+    "moncompteformation.gouv.fr": {
+      "cree": "2014-09-19"
+    },
+    "mondialrelay.com": {
+      "cree": "1999-12-02"
+    },
+    "mondialrelay.fr": {
+      "cree": "1999-12-06"
+    },
+    "monespacesante.fr": {
+      "cree": "2007-06-28"
+    },
+    "monidenum.fr": {
+      "cree": "2018-05-23"
+    },
+    "monoprix.fr": {
+      "cree": "1996-10-28"
+    },
+    "moulinex.com": {
+      "cree": "1996-02-15"
+    },
+    "moulinex.fr": {
+      "cree": "2002-09-30"
+    },
+    "mousquetaires.com": {
+      "cree": "1996-10-21"
+    },
+    "mr-bricolage.com": {
+      "cree": "1997-12-02"
+    },
+    "mr-bricolage.fr": {
+      "cree": "1997-05-26"
+    },
+    "msa.fr": {
+      "cree": "1998-01-07"
+    },
+    "mycanal.fr": {
+      "cree": "2013-02-26"
+    },
+    "n26.com": {
+      "cree": "2005-09-16"
+    },
+    "nafnaf.com": {
+      "cree": "1998-02-11"
+    },
+    "natureetdecouvertes.com": {
+      "cree": "1996-11-28"
+    },
+    "navigo.fr": {
+      "cree": "2006-05-23"
+    },
+    "net-entreprises.fr": {
+      "cree": "2000-06-12"
+    },
+    "netflix.com": {
+      "cree": "1997-11-11"
+    },
+    "newsroom-deezer.com": {
+      "cree": "2023-09-13"
+    },
+    "nocibe.fr": {
+      "cree": "1997-08-07"
+    },
+    "novotel.com": {
+      "cree": "1997-04-10"
+    },
+    "nrjmobile.fr": {
+      "cree": "2006-02-08"
+    },
+    "okaidi.com": {
+      "cree": "1997-12-08"
+    },
+    "okaidi.fr": {
+      "cree": "1997-12-07"
+    },
+    "oney.com": {
+      "cree": "2003-10-12"
+    },
+    "oney.fr": {
+      "cree": "2005-02-08"
+    },
+    "onisep.fr": {
+      "cree": "1997-10-20"
+    },
+    "optic2000.com": {
+      "cree": "1997-04-01"
+    },
+    "orange.com": {
+      "cree": "1993-12-09"
+    },
+    "orange.fr": {
+      "cree": "2001-02-01"
+    },
+    "ouest-france.fr": {
+      "cree": "1997-04-21"
+    },
+    "ouigo.com": {
+      "cree": "2010-09-30"
+    },
+    "outlook.com": {
+      "cree": "1994-08-18"
+    },
+    "paraboot.com": {
+      "cree": "1999-12-25"
+    },
+    "parcoursup.fr": {
+      "cree": "2017-10-30"
+    },
+    "paypal.com": {
+      "cree": "1999-07-15"
+    },
+    "petit-bateau.com": {
+      "cree": "2000-01-24"
+    },
+    "petit-bateau.fr": {
+      "cree": "1996-12-08"
+    },
+    "picard.fr": {
+      "cree": "1997-12-28"
+    },
+    "pierreetvacances.com": {
+      "cree": "1998-08-05"
+    },
+    "pimkie.com": {
+      "cree": "1996-10-28"
+    },
+    "pimkie.fr": {
+      "cree": "1996-11-17"
+    },
+    "pinterest.com": {
+      "cree": "2009-11-26"
+    },
+    "pinterest.fr": {
+      "cree": "2013-04-10"
+    },
+    "plesio.fr": {
+      "cree": "2025-09-19"
+    },
+    "pole-emploi.fr": {
+      "cree": "2008-10-10"
+    },
+    "primevideo.com": {
+      "cree": "2000-10-31"
+    },
+    "printemps.com": {
+      "cree": "1997-04-22"
+    },
+    "prixtel.com": {
+      "cree": "2003-09-19"
+    },
+    "promod.com": {
+      "cree": "1996-12-23"
+    },
+    "promod.fr": {
+      "cree": "1996-03-24"
+    },
+    "quechoisir.org": {
+      "cree": "1997-06-12"
+    },
+    "qwant.com": {
+      "cree": "2009-10-28"
+    },
+    "radiofrance.fr": {
+      "cree": "1999-10-07"
+    },
+    "ratp.fr": {
+      "cree": "1994-12-31"
+    },
+    "ratpdev.com": {
+      "cree": "2005-11-14"
+    },
+    "ratpgroup.com": {
+      "cree": "2010-05-07"
+    },
+    "ratplaligne.fr": {
+      "cree": "2019-06-27"
+    },
+    "red-by-sfr.fr": {
+      "cree": "2015-12-02"
+    },
+    "relaiscolis.com": {
+      "cree": "2000-06-15"
+    },
+    "revolut.com": {
+      "cree": "2006-05-04"
+    },
+    "roche-bobois.com": {
+      "cree": "1998-06-26"
+    },
+    "rowenta.com": {
+      "cree": "1996-05-01"
+    },
+    "rowenta.fr": {
+      "cree": "1996-06-06"
+    },
+    "rueducommerce.fr": {
+      "cree": "1999-05-11"
+    },
+    "ryanair.com": {
+      "cree": "1996-07-12"
+    },
+    "saint-james.com": {
+      "cree": "2001-12-10"
+    },
+    "salomon.com": {
+      "cree": "1995-01-11"
+    },
+    "sandro-paris.com": {
+      "cree": "2003-09-25"
+    },
+    "sanef-telecoms.com": {
+      "cree": "2004-05-24"
+    },
+    "sanef.com": {
+      "cree": "1998-04-21"
+    },
+    "sante.fr": {
+      "cree": "2005-08-23"
+    },
+    "santepubliquefrance.fr": {
+      "cree": "2015-01-27"
+    },
+    "sarenza.com": {
+      "cree": "2005-05-06"
+    },
+    "senat.fr": {
+      "cree": "1995-12-03"
+    },
+    "sephora.fr": {
+      "cree": "1998-04-27"
+    },
+    "sergent-major.com": {
+      "cree": "1998-04-06"
+    },
+    "service-public.fr": {
+      "cree": "2000-10-05"
+    },
+    "service-public.gouv.fr": {
+      "cree": "2024-08-02"
+    },
+    "sezane.com": {
+      "cree": "2003-04-03"
+    },
+    "sfr.fr": {
+      "cree": "1996-07-22"
+    },
+    "sfrbusiness.fr": {
+      "cree": "2009-01-29"
+    },
+    "sg.fr": {
+      "cree": "2014-12-16"
+    },
+    "shein.com": {
+      "cree": "1998-01-16"
+    },
+    "shopdisney.com": {
+      "cree": "1996-11-07"
+    },
+    "showroomprive.com": {
+      "cree": "2006-04-27"
+    },
+    "showroomprivegroup.com": {
+      "cree": "2015-06-24"
+    },
+    "sixt.co.uk": {
+      "cree": "1997-09-26"
+    },
+    "sixt.com": {
+      "cree": "1997-07-22"
+    },
+    "sixt.fr": {
+      "cree": "2000-08-01"
+    },
+    "sixt.jobs": {
+      "cree": "2005-09-15"
+    },
+    "snapchat.com": {
+      "cree": "2012-02-28"
+    },
+    "sncf-connect.com": {
+      "cree": "2021-01-25"
+    },
+    "sncf-reseau.com": {
+      "cree": "2014-03-07"
+    },
+    "sncf-voyageurs.com": {
+      "cree": "2007-03-13"
+    },
+    "sncf.com": {
+      "cree": "1996-10-14"
+    },
+    "sncf.fr": {
+      "cree": "1994-12-31"
+    },
+    "societegenerale.com": {
+      "cree": "2000-06-04"
+    },
+    "societegenerale.fr": {
+      "cree": "1999-09-09"
+    },
+    "sofinco.fr": {
+      "cree": "1995-07-11"
+    },
+    "sofitel.com": {
+      "cree": "1997-04-11"
+    },
+    "sosh.fr": {
+      "cree": "2011-05-31"
+    },
+    "sosh.re": {
+      "cree": "2019-01-28"
+    },
+    "soshcaraibe.fr": {
+      "cree": "2017-08-24"
+    },
+    "spartoo.com": {
+      "cree": "2005-09-27"
+    },
+    "sport2000.fr": {
+      "cree": "1996-12-16"
+    },
+    "spotify.com": {
+      "cree": "2006-04-23"
+    },
+    "stokomani.fr": {
+      "cree": "1999-12-28"
+    },
+    "swisslife-direct.fr": {
+      "cree": "2007-11-06"
+    },
+    "swisslife.com": {
+      "cree": "1996-05-10"
+    },
+    "swisslife.fr": {
+      "cree": "2001-08-29"
+    },
+    "taokids.com": {
+      "cree": "2011-06-12"
+    },
+    "teamtotalenergies.com": {
+      "cree": "2021-03-18"
+    },
+    "tefal.com": {
+      "cree": "1996-04-29"
+    },
+    "tefal.fr": {
+      "cree": "1996-06-06"
+    },
+    "temu.com": {
+      "cree": "2003-04-29"
+    },
+    "tf1.fr": {
+      "cree": "1995-12-03"
+    },
+    "thebackstage-deezer.com": {
+      "cree": "2023-10-09"
+    },
+    "thetrainline.com": {
+      "cree": "1998-12-07"
+    },
+    "thetrainline.fr": {
+      "cree": "2010-02-09"
+    },
+    "thewaltdisneycompany.com": {
+      "cree": "2005-03-21"
+    },
+    "tiktok.com": {
+      "cree": "1996-07-21"
+    },
+    "totalenergies.com": {
+      "cree": "2014-03-08"
+    },
+    "totalenergies.fr": {
+      "cree": "2017-06-29"
+    },
+    "trainline.com": {
+      "cree": "1997-03-13"
+    },
+    "trainline.fr": {
+      "cree": "2010-04-28"
+    },
+    "trainlinegroup.com": {
+      "cree": "2022-01-17"
+    },
+    "transavia-mobility.com": {
+      "cree": "2023-03-21"
+    },
+    "transavia.com": {
+      "cree": "1996-03-01"
+    },
+    "transavia.fr": {
+      "cree": "2003-08-12"
+    },
+    "transilien.com": {
+      "cree": "1999-09-27"
+    },
+    "tripadvisor.ca": {
+      "cree": "2002-06-21"
+    },
+    "tripadvisor.co.uk": {
+      "cree": "2002-06-21"
+    },
+    "tripadvisor.com": {
+      "cree": "1999-03-23"
+    },
+    "tripadvisor.fr": {
+      "cree": "2005-06-03"
+    },
+    "tripadvisor.mediaroom.com": {
+      "cree": "2001-05-05"
+    },
+    "tripadvisorsupport.com": {
+      "cree": "2013-04-12"
+    },
+    "trivago.ca": {
+      "cree": "2012-07-30"
+    },
+    "trivago.co.uk": {
+      "cree": "2004-07-21"
+    },
+    "trivago.com": {
+      "cree": "2004-02-18"
+    },
+    "trivago.fr": {
+      "cree": "2007-03-02"
+    },
+    "trivago.nl": {
+      "cree": "2004-07-28"
+    },
+    "truffaut.com": {
+      "cree": "1999-05-03"
+    },
+    "twitter.com": {
+      "cree": "2000-01-21"
+    },
+    "ubaldi.com": {
+      "cree": "1999-10-08"
+    },
+    "uber.com": {
+      "cree": "1995-07-14"
+    },
+    "ubereats.com": {
+      "cree": "2011-10-20"
+    },
+    "ulys.com": {
+      "cree": "2004-01-05"
+    },
+    "undiz.com": {
+      "cree": "2005-03-11"
+    },
+    "ups.com": {
+      "cree": "1992-04-07"
+    },
+    "urssaf.fr": {
+      "cree": "1995-12-27"
+    },
+    "veepee.com": {
+      "cree": "1999-12-06"
+    },
+    "veepee.fr": {
+      "cree": "2000-09-07"
+    },
+    "veja-store.com": {
+      "cree": "2007-03-21"
+    },
+    "veolia.com": {
+      "cree": "2002-12-30"
+    },
+    "veolia.fr": {
+      "cree": "2004-06-08"
+    },
+    "vertbaudet.fr": {
+      "cree": "1997-11-17"
+    },
+    "vie-publique.fr": {
+      "cree": "2001-10-30"
+    },
+    "vinci-autoroutes.com": {
+      "cree": "2008-11-06"
+    },
+    "vinted.com": {
+      "cree": "1999-06-25"
+    },
+    "vinted.fr": {
+      "cree": "2013-01-16"
+    },
+    "volotea.com": {
+      "cree": "2011-10-24"
+    },
+    "voyages-auchan.com": {
+      "cree": "1999-06-22"
+    },
+    "voyages-sncf.com": {
+      "cree": "2000-05-16"
+    },
+    "vrbo.com": {
+      "cree": "1996-07-30"
+    },
+    "vueling.com": {
+      "cree": "2003-05-09"
+    },
+    "vuelingclub.com": {
+      "cree": "2019-05-28"
+    },
+    "weldom.fr": {
+      "cree": "2008-06-19"
+    },
+    "whatsapp.com": {
+      "cree": "2008-09-04"
+    },
+    "wikipedia.org": {
+      "cree": "2001-01-13"
+    },
+    "workatcenterparcs.com": {
+      "cree": "2023-03-13"
+    },
+    "x.com": {
+      "cree": "1993-04-02"
+    },
+    "yahoo.com": {
+      "cree": "1995-01-18"
+    },
+    "youtube.com": {
+      "cree": "2005-02-15"
+    },
+    "yves-rocher.fr": {
+      "cree": "1996-08-04"
+    },
+    "zadig-et-voltaire.com": {
+      "cree": "2002-05-16"
+    },
+    "zalando.fr": {
+      "cree": "2008-08-19"
+    }
+  },
+  "retraits": []
+}

@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "dernierControle": "2026-12-09",
+  "dernierControle": "2026-12-14",
   "bilan": {
     "adresses": 674,
     "presentes": 674,
     "absentes": 0,
     "sansReponse": 0,
-    "dates": 574
+    "dates": 575
   },
   "domaines": {
     "20minutes.fr": {
@@ -1253,6 +1253,9 @@
     },
     "netflix.net": {
       "cree": "1997-12-08"
+    },
+    "netflix.shop": {
+      "cree": "2020-11-26"
     },
     "newsroom-deezer.com": {
       "cree": "2023-09-13"

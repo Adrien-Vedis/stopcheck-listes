@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "dernierControle": "2026-12-14",
+  "dernierControle": "2026-12-21",
   "bilan": {
     "adresses": 674,
     "presentes": 674,
     "absentes": 0,
     "sansReponse": 0,
-    "dates": 575
+    "dates": 574
   },
   "domaines": {
     "20minutes.fr": {
